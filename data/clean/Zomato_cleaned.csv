@@ -1,0 +1,781 @@
+restaurant_name,online_order,table_booking,rating,votes,restaurant_type,cost,rating_tier,cost_tier,has_online_order,has_table_booking
+Taste Of Grill Jayanagar,No,No,4.0,69,Quick Bites,350.0,Very Good,Budget,0,0
+Street Point Jayanagar,No,No,4.0,347,Dessert Parlor,600.0,Very Good,Mid-Range,0,0
+The Grill Whitefield,Yes,No,4.0,1044,Cafe,800.0,Very Good,Mid-Range,1,0
+Little Adda,No,No,4.0,12,Quick Bites,300.0,Very Good,Budget,0,0
+Spice House Jp Nagar,Yes,No,4.2,429,Quick Bites,600.0,Very Good,Mid-Range,1,0
+Green Point Jayanagar,No,No,3.5,509,Casual Dining,1200.0,Good,Premium,0,0
+Flavors Of Point Indiranagar,Yes,No,4.0,220,Quick Bites,400.0,Very Good,Budget,1,0
+Urban Diner Whitefield,Yes,No,4.3,513,Quick Bites,600.0,Very Good,Mid-Range,1,0
+Green Bistro Jayanagar,Yes,No,3.3,548,Quick Bites,300.0,Average,Budget,1,0
+Daily Bistro Btm,Yes,No,3.6,569,Delivery,300.0,Good,Budget,1,0
+Hungry Adda,No,No,4.2,436,Quick Bites,300.0,Very Good,Budget,0,0
+Street Dhaba Jp Nagar,Yes,No,3.7,196,Quick Bites,500.0,Good,Mid-Range,1,0
+Flavors Of Point,Yes,No,3.6,85,Quick Bites,300.0,Good,Budget,1,0
+Flavors Of Adda Btm,No,No,3.1,14,Delivery,600.0,Average,Mid-Range,0,0
+Desi Diner Jp Nagar,Yes,No,3.7,372,Delivery,300.0,Good,Budget,1,0
+Little House Indiranagar,No,No,3.9,267,Quick Bites,500.0,Good,Mid-Range,0,0
+Flavors Of House Btm,Yes,Yes,4.5,800,"Pub, Bar",1500.0,Exceptional,Premium,1,1
+Urban Corner Whitefield,Yes,Yes,4.3,36,Casual Dining,800.0,Very Good,Mid-Range,1,1
+Green Dhaba Indiranagar,Yes,Yes,4.9,522,Casual Dining,2200.0,Exceptional,Luxury,1,1
+Daily Point Whitefield,Yes,No,3.9,701,Quick Bites,350.0,Good,Budget,1,0
+Bite Treats Btm,Yes,Yes,4.0,272,Cafe,400.0,Very Good,Budget,1,1
+Golden Diner,No,No,3.5,465,Quick Bites,600.0,Good,Mid-Range,0,0
+Urban Grill Jp Nagar,Yes,Yes,4.7,19,Casual Dining,2200.0,Exceptional,Luxury,1,1
+Desi Diner Indiranagar,No,Yes,4.2,563,Casual Dining,1200.0,Very Good,Premium,0,1
+Little Corner,No,No,3.9,275,Delivery,400.0,Good,Budget,0,0
+Taste Of Grill Jp Nagar,Yes,No,4.2,1623,Quick Bites,500.0,Very Good,Mid-Range,1,0
+Urban Point Whitefield,Yes,No,3.5,262,Quick Bites,600.0,Good,Mid-Range,1,0
+Daily Spot,No,No,4.0,12,Dessert Parlor,400.0,Very Good,Budget,0,0
+Daily Grill Btm,No,No,3.5,368,Casual Dining,2200.0,Good,Luxury,0,0
+Third Wave Coffee,No,No,3.1,177,Cafe,500.0,Average,Mid-Range,0,0
+Street Diner Btm,No,No,4.0,831,Quick Bites,350.0,Very Good,Budget,0,0
+Mainland China,Yes,Yes,4.3,2200,Casual Dining,1700.0,Very Good,Luxury,1,1
+Hungry Point Indiranagar,Yes,No,3.2,525,Quick Bites,500.0,Average,Mid-Range,1,0
+Desi Diner,Yes,No,4.3,71,Quick Bites,600.0,Very Good,Mid-Range,1,0
+Golden Dhaba Hsr,Yes,No,3.3,115,Delivery,350.0,Average,Budget,1,0
+Golden Spot Jayanagar,Yes,No,4.2,463,Quick Bites,200.0,Very Good,Budget,1,0
+Hungry Grill Btm,No,No,4.0,126,Dessert Parlor,600.0,Very Good,Mid-Range,0,0
+Behrouz Biryani,No,No,3.2,371,Quick Bites,250.0,Average,Budget,0,0
+Desi Spot Jayanagar,No,Yes,4.9,145,Casual Dining,2200.0,Exceptional,Luxury,0,1
+Flavors Of Kitchen Hsr,Yes,No,3.8,192,Quick Bites,600.0,Good,Mid-Range,1,0
+Green Dhaba Jp Nagar,Yes,No,3.9,27,Cafe,400.0,Good,Budget,1,0
+Green House,Yes,Yes,4.4,109,Casual Dining,1500.0,Very Good,Premium,1,1
+The Junction Koramangala,Yes,Yes,4.1,513,Casual Dining,1200.0,Very Good,Premium,1,1
+Royal Kitchen Jp Nagar,Yes,No,3.9,146,Bakery,250.0,Good,Budget,1,0
+Bite Bistro Jp Nagar,Yes,No,3.7,12,Delivery,300.0,Good,Budget,1,0
+Taste Of Hub Jayanagar,Yes,No,3.8,285,Quick Bites,400.0,Good,Budget,1,0
+Royal House Indiranagar,Yes,No,4.0,1323,Bakery,250.0,Very Good,Budget,1,0
+Flavors Of Adda Indiranagar,No,No,4.6,264,"Pub, Bar",2200.0,Exceptional,Luxury,0,0
+Corner House Ice Cream,No,No,4.7,829,Casual Dining,2500.0,Exceptional,Luxury,0,0
+The Bistro Koramangala,Yes,No,4.4,24,Quick Bites,600.0,Very Good,Mid-Range,1,0
+Daily Corner Indiranagar,Yes,No,4.0,27,Quick Bites,500.0,Very Good,Mid-Range,1,0
+Bite Spot,Yes,No,3.7,81,Delivery,300.0,Good,Budget,1,0
+Taste Of Express Hsr,Yes,No,4.4,122,Quick Bites,300.0,Very Good,Budget,1,0
+Mcdonald'S,No,No,3.7,567,Quick Bites,250.0,Good,Budget,0,0
+Green Hub Koramangala,No,No,3.9,57,Quick Bites,500.0,Good,Mid-Range,0,0
+Smally'S Resto Cafe,Yes,No,4.0,1100,Cafe,600.0,Very Good,Mid-Range,1,0
+Urban House,No,Yes,3.7,57,Casual Dining,1500.0,Good,Premium,0,1
+Urban Junction,Yes,Yes,4.5,662,Cafe,1000.0,Exceptional,Premium,1,1
+Spice Hub Whitefield,Yes,No,3.6,587,Dessert Parlor,400.0,Good,Budget,1,0
+Bite Spot Jp Nagar,Yes,No,3.8,697,Delivery,300.0,Good,Budget,1,0
+Little Adda Whitefield,Yes,No,4.0,112,Casual Dining,2500.0,Very Good,Luxury,1,0
+The Spot Jp Nagar,Yes,No,3.9,1404,Quick Bites,500.0,Good,Mid-Range,1,0
+Spice Grill,No,Yes,4.7,52,Casual Dining,1800.0,Exceptional,Luxury,0,1
+The Treats Hsr,Yes,No,4.1,382,Delivery,600.0,Very Good,Mid-Range,1,0
+Urban Express,No,No,3.4,132,Quick Bites,250.0,Average,Budget,0,0
+The Hub Hsr,Yes,No,4.3,287,Casual Dining,2500.0,Very Good,Luxury,1,0
+Street Diner Whitefield,No,No,3.8,585,Casual Dining,1000.0,Good,Premium,0,0
+The Grill Jp Nagar,No,No,3.8,425,Quick Bites,500.0,Good,Mid-Range,0,0
+Urban Treats Jayanagar,Yes,No,3.4,136,Cafe,600.0,Average,Mid-Range,1,0
+Street Junction,No,No,3.9,1260,Casual Dining,1200.0,Good,Premium,0,0
+Daily Kitchen Whitefield,Yes,No,4.0,554,Casual Dining,1800.0,Very Good,Luxury,1,0
+Urban Bistro,No,No,4.2,513,Dessert Parlor,400.0,Very Good,Budget,0,0
+Golden Point Koramangala,Yes,Yes,4.6,468,Casual Dining,1800.0,Exceptional,Luxury,1,1
+Daily Express,Yes,No,3.8,68,Casual Dining,2200.0,Good,Luxury,1,0
+Street Junction Jayanagar,No,No,4.5,39,Quick Bites,300.0,Exceptional,Budget,0,0
+Hungry Junction Jayanagar,Yes,No,3.9,498,Quick Bites,250.0,Good,Budget,1,0
+Taste Of Bistro,Yes,No,3.3,61,Quick Bites,400.0,Average,Budget,1,0
+Little Treats Btm,Yes,Yes,3.9,581,Casual Dining,1500.0,Good,Premium,1,1
+Green Spot Whitefield,Yes,No,3.7,86,Quick Bites,200.0,Good,Budget,1,0
+Flavors Of Hub Jayanagar,Yes,No,4.0,125,Quick Bites,500.0,Very Good,Mid-Range,1,0
+Daily Kitchen Jayanagar,Yes,Yes,4.6,978,Casual Dining,2200.0,Exceptional,Luxury,1,1
+Flavors Of Grill Btm,Yes,Yes,4.0,256,Casual Dining,1500.0,Very Good,Premium,1,1
+The Kitchen Jayanagar,Yes,No,4.0,651,Bakery,500.0,Very Good,Mid-Range,1,0
+Daily Hub Btm,Yes,No,3.5,743,Quick Bites,300.0,Good,Budget,1,0
+Green Junction Jp Nagar,Yes,No,3.9,352,Quick Bites,300.0,Good,Budget,1,0
+Daily Diner Indiranagar,Yes,Yes,3.9,96,Cafe,800.0,Good,Mid-Range,1,1
+Bite Dhaba Jp Nagar,Yes,No,4.5,564,Casual Dining,1200.0,Exceptional,Premium,1,0
+The Diner Btm,Yes,No,3.9,315,Delivery,500.0,Good,Mid-Range,1,0
+Flavors Of Junction Jp Nagar,No,No,4.1,55,Quick Bites,500.0,Very Good,Mid-Range,0,0
+Urban Spot Whitefield,Yes,No,3.9,833,Delivery,300.0,Good,Budget,1,0
+The Point Btm,Yes,No,3.9,154,Quick Bites,350.0,Good,Budget,1,0
+Golden Express,No,No,3.9,437,Cafe,400.0,Good,Budget,0,0
+Spice House Indiranagar,Yes,No,3.1,657,Quick Bites,500.0,Average,Mid-Range,1,0
+Street Kitchen,Yes,No,4.2,258,Casual Dining,800.0,Very Good,Mid-Range,1,0
+Bite Express Whitefield,Yes,No,3.9,12,Dessert Parlor,400.0,Good,Budget,1,0
+Barbeque Nation,No,Yes,4.4,3800,Casual Dining,1600.0,Very Good,Luxury,0,1
+Urban Kitchen Whitefield,Yes,No,4.5,577,Casual Dining,1500.0,Exceptional,Premium,1,0
+Desi Dhaba,Yes,No,3.9,201,Quick Bites,500.0,Good,Mid-Range,1,0
+Bite Treats Koramangala,Yes,No,3.4,424,Dessert Parlor,400.0,Average,Budget,1,0
+Daily Junction Jayanagar,Yes,No,3.6,39,Quick Bites,500.0,Good,Mid-Range,1,0
+Little Hub Jp Nagar,Yes,No,3.9,1034,Quick Bites,500.0,Good,Mid-Range,1,0
+Green Point Indiranagar,No,No,3.7,144,Quick Bites,200.0,Good,Budget,0,0
+Green Junction Koramangala,No,No,4.1,125,Quick Bites,350.0,Very Good,Budget,0,0
+Spice Adda Btm,Yes,Yes,4.6,155,Casual Dining,1800.0,Exceptional,Luxury,1,1
+Street Treats Koramangala,No,No,4.1,490,Casual Dining,2500.0,Very Good,Luxury,0,0
+Taste Of Treats,Yes,No,3.9,190,Quick Bites,500.0,Good,Mid-Range,1,0
+Desi Corner Hsr,No,No,3.6,471,Beverage Shop,350.0,Good,Budget,0,0
+Street Treats Whitefield,Yes,No,3.5,149,Delivery,300.0,Good,Budget,1,0
+Street Spot,No,No,3.5,354,Quick Bites,500.0,Good,Mid-Range,0,0
+Urban Corner,Yes,No,3.2,561,Delivery,350.0,Average,Budget,1,0
+Golden Dhaba Btm,No,No,3.7,345,Quick Bites,350.0,Good,Budget,0,0
+Spice Spot Jayanagar,No,No,3.6,260,Quick Bites,350.0,Good,Budget,0,0
+Green Kitchen Whitefield,Yes,No,3.9,454,Cafe,700.0,Good,Mid-Range,1,0
+The Express Jayanagar,Yes,No,4.0,282,Quick Bites,600.0,Very Good,Mid-Range,1,0
+Street Bistro,Yes,No,3.6,241,Delivery,250.0,Good,Budget,1,0
+Desi House Jp Nagar,No,No,4.2,641,Cafe,400.0,Very Good,Budget,0,0
+Urban Diner,Yes,No,4.0,274,Dessert Parlor,500.0,Very Good,Mid-Range,1,0
+Street Hub,Yes,No,4.4,282,Cafe,600.0,Very Good,Mid-Range,1,0
+Golden Junction Jayanagar,Yes,No,4.0,652,Delivery,350.0,Very Good,Budget,1,0
+Bite Diner Jp Nagar,No,No,3.5,592,Quick Bites,300.0,Good,Budget,0,0
+Desi Hub Whitefield,Yes,No,4.1,162,Quick Bites,400.0,Very Good,Budget,1,0
+Desi Bistro Indiranagar,Yes,No,3.9,90,Bakery,250.0,Good,Budget,1,0
+Daily House Indiranagar,No,Yes,4.3,235,Casual Dining,1200.0,Very Good,Premium,0,1
+Little Diner Btm,No,No,3.6,540,Delivery,300.0,Good,Budget,0,0
+Hungry Hub Hsr,Yes,Yes,4.3,411,Casual Dining,1000.0,Very Good,Premium,1,1
+The Hub,No,No,3.7,219,Beverage Shop,200.0,Good,Budget,0,0
+Street Express,Yes,No,4.1,283,Delivery,350.0,Very Good,Budget,1,0
+Hungry Point Koramangala,No,No,3.2,494,Quick Bites,400.0,Average,Budget,0,0
+Green Grill Koramangala,No,No,4.2,466,Delivery,500.0,Very Good,Mid-Range,0,0
+Desi Hub Indiranagar,No,No,3.8,267,Quick Bites,300.0,Good,Budget,0,0
+Flavors Of Express Indiranagar,Yes,No,3.6,308,Delivery,500.0,Good,Mid-Range,1,0
+Flavors Of Junction Koramangala,No,No,3.8,103,Quick Bites,200.0,Good,Budget,0,0
+Daily Bistro Whitefield,Yes,No,3.9,269,Delivery,200.0,Good,Budget,1,0
+Bite Diner,No,Yes,4.5,123,Casual Dining,1800.0,Exceptional,Luxury,0,1
+Urban Junction Btm,Yes,No,3.0,572,Quick Bites,200.0,Average,Budget,1,0
+Urban Dhaba Indiranagar,Yes,Yes,4.6,191,Casual Dining,1000.0,Exceptional,Premium,1,1
+The Point Whitefield,Yes,No,3.7,151,Quick Bites,400.0,Good,Budget,1,0
+Urban Dhaba Btm,Yes,No,3.9,76,Quick Bites,200.0,Good,Budget,1,0
+Daily Diner Whitefield,No,No,4.4,360,Quick Bites,200.0,Very Good,Budget,0,0
+Daily House Jp Nagar,Yes,Yes,4.7,33,Casual Dining,1200.0,Exceptional,Premium,1,1
+Hungry Express Koramangala,Yes,No,3.6,138,Quick Bites,200.0,Good,Budget,1,0
+Desi Point Indiranagar,Yes,Yes,4.9,126,Casual Dining,1200.0,Exceptional,Premium,1,1
+Hungry Dhaba Indiranagar,Yes,No,4.2,12,Casual Dining,1200.0,Very Good,Premium,1,0
+Desi Spot Indiranagar,No,Yes,4.4,97,Casual Dining,1500.0,Very Good,Premium,0,1
+Street Treats,No,No,3.8,157,Delivery,400.0,Good,Budget,0,0
+Bite Bistro Jayanagar,Yes,No,3.8,182,Quick Bites,300.0,Good,Budget,1,0
+Hungry Adda Whitefield,No,No,4.2,42,Bakery,250.0,Very Good,Budget,0,0
+Desi Dhaba Indiranagar,Yes,No,3.4,66,Quick Bites,500.0,Average,Mid-Range,1,0
+Toit,Yes,No,3.3,251,Quick Bites,350.0,Average,Budget,1,0
+Desi Hub Btm,Yes,No,4.6,13,Cafe,1000.0,Exceptional,Premium,1,0
+Flavors Of Corner Jp Nagar,Yes,No,4.4,90,Casual Dining,1800.0,Very Good,Luxury,1,0
+Royal House Jp Nagar,Yes,Yes,4.0,1132,Casual Dining,1200.0,Very Good,Premium,1,1
+Bite Express,Yes,No,3.9,12,Delivery,250.0,Good,Budget,1,0
+Spice Diner Jp Nagar,No,No,3.8,666,Dessert Parlor,700.0,Good,Mid-Range,0,0
+Daily Adda Jayanagar,Yes,No,3.1,263,Quick Bites,200.0,Average,Budget,1,0
+Little Spot,Yes,No,4.2,117,Casual Dining,2500.0,Very Good,Luxury,1,0
+Street Treats Indiranagar,Yes,No,3.6,204,Delivery,200.0,Good,Budget,1,0
+The Corner Whitefield,Yes,No,4.0,484,Quick Bites,200.0,Very Good,Budget,1,0
+Green Diner Jayanagar,Yes,No,4.9,248,Casual Dining,1800.0,Exceptional,Luxury,1,0
+Hungry Spot Jayanagar,Yes,No,3.7,71,Bakery,600.0,Good,Mid-Range,1,0
+Taste Of Junction Koramangala,Yes,No,4.1,770,Quick Bites,600.0,Very Good,Mid-Range,1,0
+Little House Btm,No,No,2.7,12,Cafe,500.0,Average,Mid-Range,0,0
+Golden Grill Koramangala,Yes,No,3.6,544,Dessert Parlor,600.0,Good,Mid-Range,1,0
+Windmills Craftworks,No,No,4.3,1188,Quick Bites,300.0,Very Good,Budget,0,0
+Street Corner,No,No,4.0,479,Casual Dining,1800.0,Very Good,Luxury,0,0
+Taste Of Hub Jp Nagar,Yes,No,4.0,195,Quick Bites,300.0,Very Good,Budget,1,0
+Desi House Jayanagar,Yes,No,4.7,571,Casual Dining,2200.0,Exceptional,Luxury,1,0
+The Bistro Jayanagar,Yes,No,4.6,3315,Delivery,600.0,Exceptional,Mid-Range,1,0
+Urban Kitchen Koramangala,Yes,No,4.3,12,Beverage Shop,500.0,Very Good,Mid-Range,1,0
+Golden Bistro Hsr,No,Yes,3.6,125,Casual Dining,1500.0,Good,Premium,0,1
+Green Dhaba,Yes,Yes,4.9,260,Casual Dining,2500.0,Exceptional,Luxury,1,1
+Royal Dhaba Koramangala,Yes,No,3.5,165,Quick Bites,400.0,Good,Budget,1,0
+Daily Adda Indiranagar,Yes,No,3.8,655,Cafe,1000.0,Good,Premium,1,0
+Hungry Corner Whitefield,Yes,No,4.7,158,Delivery,250.0,Exceptional,Budget,1,0
+Flavors Of Corner Whitefield,Yes,No,3.7,317,Bakery,200.0,Good,Budget,1,0
+Flavors Of Hub Koramangala,Yes,No,4.0,275,Quick Bites,500.0,Very Good,Mid-Range,1,0
+Daily Treats Koramangala,Yes,No,3.3,300,Quick Bites,350.0,Average,Budget,1,0
+Street Adda Indiranagar,Yes,No,3.2,711,Bakery,400.0,Average,Budget,1,0
+Daily Kitchen Hsr,Yes,No,4.3,263,Quick Bites,400.0,Very Good,Budget,1,0
+Royal Spot Btm,No,No,3.8,404,Casual Dining,1800.0,Good,Luxury,0,0
+Taste Of Dhaba Jp Nagar,No,Yes,4.0,190,Cafe,500.0,Very Good,Mid-Range,0,1
+Royal Dhaba,Yes,No,4.1,253,Cafe,1000.0,Very Good,Premium,1,0
+Flavors Of Diner Btm,Yes,No,4.3,698,Quick Bites,600.0,Very Good,Mid-Range,1,0
+Bite Diner Indiranagar,Yes,No,4.3,188,Quick Bites,350.0,Very Good,Budget,1,0
+Little Hub Hsr,Yes,No,3.9,630,Quick Bites,350.0,Good,Budget,1,0
+Behrouz Biryani,Yes,No,4.1,1300,Delivery,700.0,Very Good,Mid-Range,1,0
+Daily Hub Hsr,Yes,No,4.1,214,Dessert Parlor,800.0,Very Good,Mid-Range,1,0
+Desi Hub Jp Nagar,Yes,Yes,4.2,307,Casual Dining,800.0,Very Good,Mid-Range,1,1
+Street Adda Btm,Yes,No,3.7,102,Quick Bites,500.0,Good,Mid-Range,1,0
+Onesta,Yes,No,4.5,764,Quick Bites,600.0,Exceptional,Mid-Range,1,0
+Street Point Jp Nagar,Yes,No,3.4,502,Quick Bites,200.0,Average,Budget,1,0
+Street Hub Jp Nagar,No,Yes,4.5,881,Casual Dining,2500.0,Exceptional,Luxury,0,1
+Daily Kitchen,Yes,No,4.1,506,Quick Bites,350.0,Very Good,Budget,1,0
+Hungry Spot,Yes,No,3.3,566,Quick Bites,200.0,Average,Budget,1,0
+Bite Spot Btm,Yes,No,3.6,12,Casual Dining,800.0,Good,Mid-Range,1,0
+Green Corner Indiranagar,Yes,No,3.7,883,Quick Bites,350.0,Good,Budget,1,0
+Taste Of Point,Yes,No,3.2,12,Cafe,800.0,Average,Mid-Range,1,0
+The Bistro,Yes,No,4.4,859,Cafe,400.0,Very Good,Budget,1,0
+Daily Bistro,Yes,No,4.0,198,Bakery,600.0,Very Good,Mid-Range,1,0
+Taste Of Corner Koramangala,Yes,No,3.8,537,Delivery,400.0,Good,Budget,1,0
+Royal Express Btm,No,No,3.6,571,Bakery,350.0,Good,Budget,0,0
+Golden Point Jp Nagar,Yes,No,3.9,282,Quick Bites,600.0,Good,Mid-Range,1,0
+Royal House Whitefield,Yes,No,4.2,87,Quick Bites,200.0,Very Good,Budget,1,0
+Bite Bistro Btm,Yes,No,4.9,1474,Casual Dining,2500.0,Exceptional,Luxury,1,0
+Onesta,Yes,Yes,4.3,3200,Casual Dining,600.0,Very Good,Mid-Range,1,1
+Desi House Indiranagar,Yes,No,3.7,182,Delivery,200.0,Good,Budget,1,0
+Golden Diner Whitefield,No,No,3.4,437,Quick Bites,500.0,Average,Mid-Range,0,0
+Hungry Junction,Yes,No,3.9,204,Casual Dining,800.0,Good,Mid-Range,1,0
+Street Corner Koramangala,Yes,No,3.8,680,Casual Dining,1500.0,Good,Premium,1,0
+Street House Koramangala,Yes,No,3.6,848,Quick Bites,350.0,Good,Budget,1,0
+Spice Junction Whitefield,Yes,No,4.5,333,Quick Bites,500.0,Exceptional,Mid-Range,1,0
+Little Bistro Jp Nagar,Yes,No,4.2,217,Casual Dining,2500.0,Very Good,Luxury,1,0
+Royal Dhaba Hsr,Yes,No,3.8,182,Dessert Parlor,800.0,Good,Mid-Range,1,0
+Green Adda,No,No,3.5,154,Quick Bites,200.0,Good,Budget,0,0
+Golden Corner Indiranagar,Yes,Yes,4.1,528,Casual Dining,1000.0,Very Good,Premium,1,1
+Royal House Hsr,Yes,Yes,4.8,438,Casual Dining,2500.0,Exceptional,Luxury,1,1
+Royal Diner Hsr,Yes,No,4.1,174,Quick Bites,400.0,Very Good,Budget,1,0
+Spice House Btm,Yes,No,4.0,60,Quick Bites,600.0,Very Good,Mid-Range,1,0
+Urban Express Hsr,No,Yes,4.3,371,Casual Dining,800.0,Very Good,Mid-Range,0,1
+Golden Junction Koramangala,No,No,4.9,188,Cafe,1000.0,Exceptional,Premium,0,0
+Desi Express Btm,No,No,4.0,667,Cafe,700.0,Very Good,Mid-Range,0,0
+Urban Diner Koramangala,Yes,Yes,4.3,47,"Pub, Bar",800.0,Very Good,Mid-Range,1,1
+Royal Junction Whitefield,Yes,No,3.6,222,Quick Bites,300.0,Good,Budget,1,0
+Royal Grill Indiranagar,No,No,3.9,12,Quick Bites,600.0,Good,Mid-Range,0,0
+Daily Diner Btm,No,No,3.5,238,Delivery,200.0,Good,Budget,0,0
+The House Koramangala,Yes,No,3.0,101,Quick Bites,350.0,Average,Budget,1,0
+Street Kitchen Whitefield,Yes,No,4.0,570,Quick Bites,600.0,Very Good,Mid-Range,1,0
+Desi House,Yes,Yes,3.9,205,Casual Dining,800.0,Good,Mid-Range,1,1
+Street Bistro Jayanagar,Yes,Yes,4.1,426,Casual Dining,2200.0,Very Good,Luxury,1,1
+Daily Kitchen Btm,No,No,4.2,360,Quick Bites,300.0,Very Good,Budget,0,0
+Little Point Jayanagar,No,No,4.2,419,Quick Bites,350.0,Very Good,Budget,0,0
+Desi Express,Yes,No,3.9,127,Delivery,500.0,Good,Mid-Range,1,0
+Bite House Btm,Yes,Yes,4.3,1861,"Pub, Bar",2500.0,Very Good,Luxury,1,1
+Desi Adda,No,No,4.0,829,"Pub, Bar",2500.0,Very Good,Luxury,0,0
+The Diner Indiranagar,Yes,No,3.6,13,Quick Bites,200.0,Good,Budget,1,0
+Spice Spot Whitefield,Yes,Yes,4.0,853,Cafe,800.0,Very Good,Mid-Range,1,1
+Little House Koramangala,Yes,Yes,4.5,542,Casual Dining,800.0,Exceptional,Mid-Range,1,1
+Urban Grill Koramangala,Yes,No,4.1,1574,Casual Dining,1000.0,Very Good,Premium,1,0
+Little Diner Jp Nagar,No,No,4.0,105,Dessert Parlor,600.0,Very Good,Mid-Range,0,0
+Spice Hub Jayanagar,Yes,No,4.2,577,Bakery,250.0,Very Good,Budget,1,0
+Taste Of Kitchen Btm,Yes,No,2.9,433,Quick Bites,350.0,Average,Budget,1,0
+Little Corner Koramangala,Yes,No,3.9,98,Bakery,600.0,Good,Mid-Range,1,0
+Golden Grill Hsr,No,No,3.5,158,Casual Dining,1000.0,Good,Premium,0,0
+Green Corner Jayanagar,No,No,3.9,1420,Cafe,700.0,Good,Mid-Range,0,0
+The Junction,No,Yes,4.4,757,"Pub, Bar",1200.0,Very Good,Premium,0,1
+Urban Grill,Yes,Yes,3.9,193,Casual Dining,1000.0,Good,Premium,1,1
+Spice Grill Indiranagar,Yes,No,4.0,120,Delivery,350.0,Very Good,Budget,1,0
+The Spot,Yes,No,4.0,763,Cafe,1000.0,Very Good,Premium,1,0
+Green Spot,Yes,No,3.6,373,Quick Bites,400.0,Good,Budget,1,0
+Flavors Of Diner,Yes,No,4.4,1616,Quick Bites,500.0,Very Good,Mid-Range,1,0
+Golden Bistro Btm,No,Yes,4.2,213,"Pub, Bar",1800.0,Very Good,Luxury,0,1
+Leon'S Burgers & Wings,No,No,3.1,239,Delivery,500.0,Average,Mid-Range,0,0
+Spice Junction,Yes,No,4.1,33,Casual Dining,2500.0,Very Good,Luxury,1,0
+The Dhaba Whitefield,Yes,No,3.8,342,Delivery,250.0,Good,Budget,1,0
+The Diner,No,No,3.7,604,Quick Bites,200.0,Good,Budget,0,0
+Taste Of Bistro Koramangala,No,Yes,3.9,1250,Cafe,700.0,Good,Mid-Range,0,1
+Hungry Grill Hsr,No,No,4.0,233,Quick Bites,200.0,Very Good,Budget,0,0
+Taste Of Express,Yes,No,4.0,106,Quick Bites,200.0,Very Good,Budget,1,0
+Daily Adda,Yes,No,4.1,623,Quick Bites,250.0,Very Good,Budget,1,0
+Hungry Diner,Yes,No,3.4,53,Quick Bites,250.0,Average,Budget,1,0
+Street Junction Jp Nagar,No,Yes,4.7,151,Casual Dining,2200.0,Exceptional,Luxury,0,1
+Hungry Diner Jayanagar,Yes,No,4.2,275,Cafe,700.0,Very Good,Mid-Range,1,0
+The Spot Indiranagar,Yes,No,4.2,115,Delivery,350.0,Very Good,Budget,1,0
+Daily Kitchen Jp Nagar,Yes,No,4.1,611,Cafe,700.0,Very Good,Mid-Range,1,0
+The House Indiranagar,No,Yes,4.5,21,Cafe,400.0,Exceptional,Budget,0,1
+Green Hub,Yes,Yes,4.2,822,Cafe,500.0,Very Good,Mid-Range,1,1
+Spice Hub Btm,No,No,3.4,101,Casual Dining,2200.0,Average,Luxury,0,0
+Urban Hub,Yes,No,4.0,33,Quick Bites,350.0,Very Good,Budget,1,0
+Royal Point Hsr,No,No,3.5,120,Quick Bites,250.0,Good,Budget,0,0
+Green Express Whitefield,No,No,3.9,991,Quick Bites,300.0,Good,Budget,0,0
+Domino'S Pizza,Yes,No,4.0,2600,Delivery,500.0,Very Good,Mid-Range,1,0
+Bite Diner Hsr,No,No,3.3,223,Quick Bites,300.0,Average,Budget,0,0
+Urban Corner Jayanagar,Yes,No,3.3,129,Quick Bites,250.0,Average,Budget,1,0
+Spice Spot Jp Nagar,Yes,No,4.9,12,Casual Dining,2200.0,Exceptional,Luxury,1,0
+Little Bistro,Yes,No,4.1,83,Casual Dining,800.0,Very Good,Mid-Range,1,0
+Green Treats Jp Nagar,Yes,No,4.3,695,Quick Bites,350.0,Very Good,Budget,1,0
+Spice Bistro,Yes,No,3.8,83,Beverage Shop,400.0,Good,Budget,1,0
+Little Diner,Yes,No,4.1,289,Quick Bites,300.0,Very Good,Budget,1,0
+The Kitchen,No,No,3.5,230,Quick Bites,400.0,Good,Budget,0,0
+Spice Junction Jayanagar,Yes,No,4.7,531,Quick Bites,500.0,Exceptional,Mid-Range,1,0
+Little Grill Indiranagar,No,No,4.2,887,Quick Bites,350.0,Very Good,Budget,0,0
+Golden Hub Jayanagar,Yes,No,3.5,421,Cafe,400.0,Good,Budget,1,0
+Third Wave Coffee,Yes,No,4.3,1400,Cafe,500.0,Very Good,Mid-Range,1,0
+Spice Adda,Yes,No,3.6,447,Quick Bites,300.0,Good,Budget,1,0
+The Diner Jayanagar,Yes,No,3.5,375,Delivery,200.0,Good,Budget,1,0
+Desi Adda Jp Nagar,Yes,No,3.8,381,Delivery,350.0,Good,Budget,1,0
+Flavors Of Corner Jayanagar,Yes,No,4.5,493,Dessert Parlor,700.0,Exceptional,Mid-Range,1,0
+Spice Bistro Btm,Yes,No,3.6,350,Quick Bites,250.0,Good,Budget,1,0
+Bite Adda Whitefield,Yes,No,4.1,674,Quick Bites,400.0,Very Good,Budget,1,0
+Hungry Spot Btm,No,Yes,3.8,82,Casual Dining,1500.0,Good,Premium,0,1
+Empire Restaurant,No,Yes,4.5,535,Casual Dining,1800.0,Exceptional,Luxury,0,1
+Little Express Jayanagar,Yes,No,3.6,598,Quick Bites,350.0,Good,Budget,1,0
+Smoor,Yes,No,4.2,950,Dessert Parlor,800.0,Very Good,Mid-Range,1,0
+Desi Point,Yes,No,4.2,395,Casual Dining,1000.0,Very Good,Premium,1,0
+Street House Indiranagar,No,No,3.1,266,Casual Dining,1200.0,Average,Premium,0,0
+Golden Express Koramangala,No,No,3.3,1231,Quick Bites,250.0,Average,Budget,0,0
+Flavors Of House,Yes,No,4.3,434,Casual Dining,800.0,Very Good,Mid-Range,1,0
+Desi Point Btm,Yes,No,3.9,331,Quick Bites,300.0,Good,Budget,1,0
+Flavors Of Diner Hsr,Yes,No,4.2,864,Dessert Parlor,700.0,Very Good,Mid-Range,1,0
+Desi Adda Hsr,No,No,3.4,139,Delivery,600.0,Average,Mid-Range,0,0
+Bite Junction,Yes,Yes,4.9,936,"Pub, Bar",1200.0,Exceptional,Premium,1,1
+The Treats Indiranagar,Yes,No,3.5,208,Quick Bites,500.0,Good,Mid-Range,1,0
+Street Spot Whitefield,No,No,4.0,1098,Cafe,800.0,Very Good,Mid-Range,0,0
+Green Hub Jp Nagar,Yes,Yes,4.0,901,Dessert Parlor,400.0,Very Good,Budget,1,1
+The Express,Yes,No,3.5,411,Casual Dining,800.0,Good,Mid-Range,1,0
+Little Point Btm,Yes,No,3.2,159,Cafe,500.0,Average,Mid-Range,1,0
+Daily House Whitefield,Yes,No,4.2,143,Quick Bites,600.0,Very Good,Mid-Range,1,0
+Desi Treats Jayanagar,Yes,No,3.7,1050,Quick Bites,500.0,Good,Mid-Range,1,0
+Green Kitchen,Yes,No,3.9,99,Casual Dining,1800.0,Good,Luxury,1,0
+Spice Express Jp Nagar,Yes,No,3.1,230,Quick Bites,350.0,Average,Budget,1,0
+Mainland China,Yes,Yes,4.3,150,Casual Dining,800.0,Very Good,Mid-Range,1,1
+Bite Hub Koramangala,Yes,Yes,4.3,480,Casual Dining,2200.0,Very Good,Luxury,1,1
+Glen'S Bakehouse,Yes,No,4.3,311,Casual Dining,2500.0,Very Good,Luxury,1,0
+Green Adda Koramangala,Yes,No,3.8,76,Cafe,500.0,Good,Mid-Range,1,0
+Urban Adda Indiranagar,No,No,3.9,760,Quick Bites,250.0,Good,Budget,0,0
+Daily Hub Whitefield,Yes,No,3.6,892,Quick Bites,400.0,Good,Budget,1,0
+Flavors Of Junction,Yes,No,4.6,78,Delivery,300.0,Exceptional,Budget,1,0
+Taste Of Corner Whitefield,Yes,No,3.7,365,Cafe,500.0,Good,Mid-Range,1,0
+Flavors Of Dhaba Koramangala,No,No,3.7,154,Cafe,1000.0,Good,Premium,0,0
+Desi Grill Hsr,Yes,No,4.0,211,Casual Dining,1800.0,Very Good,Luxury,1,0
+Mcdonald'S,Yes,No,3.9,2100,Quick Bites,400.0,Good,Budget,1,0
+Royal Spot Jayanagar,No,Yes,3.8,330,Casual Dining,1200.0,Good,Premium,0,1
+Street Dhaba Koramangala,Yes,Yes,4.4,832,Casual Dining,2500.0,Very Good,Luxury,1,1
+Royal Spot Indiranagar,No,No,4.3,563,Quick Bites,600.0,Very Good,Mid-Range,0,0
+Desi Kitchen Btm,Yes,No,3.9,1154,Delivery,500.0,Good,Mid-Range,1,0
+Flavors Of Dhaba,Yes,No,4.2,537,Casual Dining,1800.0,Very Good,Luxury,1,0
+Golden Dhaba,No,No,3.6,680,Cafe,500.0,Good,Mid-Range,0,0
+Street Grill,Yes,No,3.1,501,Beverage Shop,200.0,Average,Budget,1,0
+Daily Junction Btm,Yes,Yes,3.6,749,Dessert Parlor,400.0,Good,Budget,1,1
+Royal Adda,Yes,No,4.2,379,Cafe,1000.0,Very Good,Premium,1,0
+Spice Express Btm,Yes,No,3.7,1110,Quick Bites,500.0,Good,Mid-Range,1,0
+Leon'S Burgers & Wings,Yes,No,4.3,1600,Quick Bites,500.0,Very Good,Mid-Range,1,0
+Nagarjuna,Yes,No,4.1,609,Cafe,1000.0,Very Good,Premium,1,0
+Little Adda Hsr,Yes,No,4.2,303,Quick Bites,400.0,Very Good,Budget,1,0
+Bite Point Jp Nagar,Yes,No,3.7,533,"Pub, Bar",2200.0,Good,Luxury,1,0
+Daily Express Jp Nagar,No,No,4.2,944,Delivery,500.0,Very Good,Mid-Range,0,0
+Taste Of Hub,Yes,Yes,3.9,154,Casual Dining,800.0,Good,Mid-Range,1,1
+Hungry Kitchen Koramangala,No,No,3.6,234,Quick Bites,300.0,Good,Budget,0,0
+Daily Grill Whitefield,Yes,No,4.0,233,Quick Bites,400.0,Very Good,Budget,1,0
+Street Hub Btm,Yes,No,3.9,316,Delivery,350.0,Good,Budget,1,0
+Desi Diner Btm,Yes,Yes,4.9,1010,Cafe,800.0,Exceptional,Mid-Range,1,1
+Hungry Adda Jp Nagar,Yes,No,4.6,102,Cafe,400.0,Exceptional,Budget,1,0
+Desi Bistro Whitefield,Yes,No,4.5,193,Casual Dining,2500.0,Exceptional,Luxury,1,0
+Taste Of Point Indiranagar,Yes,No,3.9,771,Quick Bites,400.0,Good,Budget,1,0
+Royal Dhaba Whitefield,Yes,No,3.8,269,Cafe,600.0,Good,Mid-Range,1,0
+Taste Of Diner Jp Nagar,No,No,4.2,13,Delivery,350.0,Very Good,Budget,0,0
+Daily Grill,No,Yes,4.9,358,Casual Dining,1800.0,Exceptional,Luxury,0,1
+Green Bistro Btm,Yes,Yes,4.1,1427,Casual Dining,800.0,Very Good,Mid-Range,1,1
+Green House Indiranagar,Yes,No,3.8,196,Bakery,600.0,Good,Mid-Range,1,0
+Bite Point Btm,Yes,No,3.7,272,Cafe,400.0,Good,Budget,1,0
+Royal Junction Jp Nagar,Yes,No,4.4,479,Cafe,800.0,Very Good,Mid-Range,1,0
+Spice Grill Jp Nagar,Yes,No,3.9,184,Delivery,300.0,Good,Budget,1,0
+Spice House,Yes,No,3.9,64,Quick Bites,400.0,Good,Budget,1,0
+Desi Junction,Yes,Yes,4.2,1623,Dessert Parlor,600.0,Very Good,Mid-Range,1,1
+Desi Point Hsr,No,No,3.9,636,Cafe,1000.0,Good,Premium,0,0
+The Express Indiranagar,Yes,No,3.9,379,Quick Bites,200.0,Good,Budget,1,0
+Little Dhaba,Yes,No,3.3,101,Quick Bites,400.0,Average,Budget,1,0
+Spice Spot,No,No,3.7,23,Casual Dining,800.0,Good,Mid-Range,0,0
+Golden Treats Koramangala,Yes,Yes,3.4,35,"Pub, Bar",1500.0,Average,Premium,1,1
+Street Express Jayanagar,Yes,No,4.0,47,Delivery,400.0,Very Good,Budget,1,0
+Taste Of Adda Btm,Yes,No,4.1,639,Quick Bites,250.0,Very Good,Budget,1,0
+Toit,No,Yes,4.6,4900,"Pub, Bar",1600.0,Exceptional,Luxury,0,1
+Daily Junction Whitefield,No,Yes,4.3,1177,Casual Dining,1800.0,Very Good,Luxury,0,1
+Taste Of Dhaba Indiranagar,Yes,Yes,4.8,1065,Casual Dining,1200.0,Exceptional,Premium,1,1
+Domino'S Pizza,Yes,No,3.6,105,"Pub, Bar",800.0,Good,Mid-Range,1,0
+Hungry Adda Indiranagar,No,No,4.9,310,Casual Dining,1200.0,Exceptional,Premium,0,0
+Urban Diner Hsr,Yes,No,3.6,47,Quick Bites,350.0,Good,Budget,1,0
+Little Grill Hsr,Yes,No,3.8,12,Delivery,400.0,Good,Budget,1,0
+Spice Adda Jp Nagar,No,No,4.0,123,Beverage Shop,500.0,Very Good,Mid-Range,0,0
+Corner House Ice Cream,No,No,4.6,2400,Dessert Parlor,300.0,Exceptional,Budget,0,0
+Desi Dhaba Koramangala,Yes,Yes,4.1,27,Dessert Parlor,1000.0,Very Good,Premium,1,1
+Taste Of Point Jp Nagar,Yes,No,4.5,743,Delivery,200.0,Exceptional,Budget,1,0
+Golden Bistro Whitefield,Yes,No,4.6,1184,Beverage Shop,200.0,Exceptional,Budget,1,0
+Desi Dhaba Btm,No,No,4.3,154,Cafe,1000.0,Very Good,Premium,0,0
+Green Spot Indiranagar,Yes,No,3.8,21,Quick Bites,350.0,Good,Budget,1,0
+Bite Adda Btm,No,No,4.2,543,Casual Dining,1800.0,Very Good,Luxury,0,0
+Kfc,No,No,3.7,686,Quick Bites,200.0,Good,Budget,0,0
+Hungry Grill,Yes,Yes,4.0,539,Casual Dining,1500.0,Very Good,Premium,1,1
+Royal Junction Hsr,Yes,No,3.6,217,Quick Bites,500.0,Good,Mid-Range,1,0
+Bite House Hsr,Yes,No,4.0,31,Quick Bites,200.0,Very Good,Budget,1,0
+Desi Grill Btm,Yes,Yes,4.3,333,"Pub, Bar",1000.0,Very Good,Premium,1,1
+Street Adda,No,No,3.6,70,Quick Bites,250.0,Good,Budget,0,0
+Street Hub Koramangala,No,Yes,4.0,131,Casual Dining,1500.0,Very Good,Premium,0,1
+Urban Hub Indiranagar,Yes,No,3.4,207,Cafe,400.0,Average,Budget,1,0
+Bite Hub,Yes,No,3.8,34,Delivery,400.0,Good,Budget,1,0
+Golden Hub,Yes,Yes,4.9,212,Casual Dining,2200.0,Exceptional,Luxury,1,1
+Taste Of Corner Jayanagar,Yes,No,3.7,206,Delivery,300.0,Good,Budget,1,0
+Taste Of Junction Btm,No,Yes,4.4,245,Casual Dining,1500.0,Very Good,Premium,0,1
+Flavors Of Bistro Koramangala,Yes,No,3.3,14,Quick Bites,400.0,Average,Budget,1,0
+Street Diner Hsr,No,No,4.5,59,Casual Dining,1500.0,Exceptional,Premium,0,0
+Smally'S Resto Cafe,No,Yes,4.5,309,Casual Dining,2500.0,Exceptional,Luxury,0,1
+Golden Spot Indiranagar,Yes,Yes,3.7,635,Cafe,600.0,Good,Mid-Range,1,1
+Desi Kitchen,Yes,No,3.6,12,Cafe,600.0,Good,Mid-Range,1,0
+Spice Dhaba Btm,Yes,No,3.4,183,Quick Bites,250.0,Average,Budget,1,0
+Hungry Diner Hsr,Yes,No,3.9,212,Quick Bites,300.0,Good,Budget,1,0
+Royal Point Jp Nagar,No,No,3.6,100,Casual Dining,1200.0,Good,Premium,0,0
+Daily Junction Jp Nagar,Yes,Yes,4.0,694,Casual Dining,1500.0,Very Good,Premium,1,1
+Flavors Of Adda Jp Nagar,Yes,Yes,4.4,72,Casual Dining,1200.0,Very Good,Premium,1,1
+Golden Point,Yes,No,3.7,623,Delivery,400.0,Good,Budget,1,0
+Green Express Jayanagar,Yes,No,3.7,534,Dessert Parlor,800.0,Good,Mid-Range,1,0
+Bite Corner Jayanagar,Yes,No,3.9,308,Quick Bites,400.0,Good,Budget,1,0
+Spice Dhaba,No,No,3.6,306,Quick Bites,300.0,Good,Budget,0,0
+Hungry Corner Hsr,Yes,No,3.9,667,Quick Bites,600.0,Good,Mid-Range,1,0
+Golden Diner Hsr,Yes,No,3.8,393,Cafe,500.0,Good,Mid-Range,1,0
+Little Grill Btm,Yes,No,3.5,12,Cafe,800.0,Good,Mid-Range,1,0
+Golden Adda Koramangala,Yes,Yes,4.8,32,"Pub, Bar",1500.0,Exceptional,Premium,1,1
+Little Express Btm,Yes,No,4.2,52,Cafe,800.0,Very Good,Mid-Range,1,0
+Street House Whitefield,No,Yes,4.6,250,Casual Dining,1800.0,Exceptional,Luxury,0,1
+Taste Of Junction Hsr,No,No,3.5,78,Casual Dining,800.0,Good,Mid-Range,0,0
+Spice Corner Jp Nagar,Yes,No,3.2,112,Quick Bites,300.0,Average,Budget,1,0
+Urban Spot Jayanagar,No,No,4.0,507,Dessert Parlor,600.0,Very Good,Mid-Range,0,0
+Green Dhaba Btm,Yes,No,3.7,125,Quick Bites,600.0,Good,Mid-Range,1,0
+Hungry Point Hsr,Yes,No,4.0,420,Cafe,1000.0,Very Good,Premium,1,0
+Bite Adda Koramangala,Yes,No,4.4,81,Casual Dining,2500.0,Very Good,Luxury,1,0
+The Treats Jayanagar,No,No,4.2,629,Quick Bites,200.0,Very Good,Budget,0,0
+Hungry House Jp Nagar,No,No,3.8,991,Quick Bites,300.0,Good,Budget,0,0
+Taste Of House,Yes,No,4.2,260,Quick Bites,200.0,Very Good,Budget,1,0
+Royal Diner,No,No,3.7,116,Quick Bites,400.0,Good,Budget,0,0
+Street Diner,Yes,No,3.6,64,Delivery,600.0,Good,Mid-Range,1,0
+Hungry Dhaba Jayanagar,Yes,Yes,4.8,268,Casual Dining,1200.0,Exceptional,Premium,1,1
+Taste Of Corner Btm,Yes,No,4.3,18,Quick Bites,400.0,Very Good,Budget,1,0
+Hungry House Hsr,No,Yes,4.5,118,Casual Dining,2200.0,Exceptional,Luxury,0,1
+Street Grill Whitefield,No,No,3.8,267,Dessert Parlor,600.0,Good,Mid-Range,0,0
+Taste Of Adda,No,Yes,4.6,474,Casual Dining,2200.0,Exceptional,Luxury,0,1
+Royal Corner Hsr,No,No,4.9,1383,Casual Dining,1000.0,Exceptional,Premium,0,0
+Royal Diner Btm,Yes,Yes,4.4,502,Dessert Parlor,600.0,Very Good,Mid-Range,1,1
+Taste Of Junction Indiranagar,No,Yes,3.9,363,Cafe,600.0,Good,Mid-Range,0,1
+Green Spot Jp Nagar,Yes,No,3.9,238,Casual Dining,2200.0,Good,Luxury,1,0
+Truffles,Yes,No,4.7,4800,Cafe,900.0,Exceptional,Premium,1,0
+Desi Bistro,Yes,No,3.4,729,Casual Dining,800.0,Average,Mid-Range,1,0
+Royal Kitchen,No,No,4.0,176,Dessert Parlor,500.0,Very Good,Mid-Range,0,0
+Green Diner,Yes,No,4.1,353,Delivery,300.0,Very Good,Budget,1,0
+Green Adda Jayanagar,Yes,No,3.4,391,Delivery,200.0,Average,Budget,1,0
+Daily Treats,Yes,No,4.3,54,Quick Bites,400.0,Very Good,Budget,1,0
+Flavors Of Spot,Yes,Yes,4.5,805,Casual Dining,1500.0,Exceptional,Premium,1,1
+Daily Diner Jp Nagar,No,No,3.1,362,Quick Bites,500.0,Average,Mid-Range,0,0
+Spice Point,Yes,No,3.9,378,Quick Bites,600.0,Good,Mid-Range,1,0
+Meghana Foods,No,No,4.2,158,Dessert Parlor,600.0,Very Good,Mid-Range,0,0
+Little Treats Jp Nagar,Yes,No,4.5,112,Quick Bites,300.0,Exceptional,Budget,1,0
+Flavors Of House Koramangala,No,No,4.0,305,Casual Dining,1500.0,Very Good,Premium,0,0
+Green Kitchen Hsr,Yes,No,4.3,83,Quick Bites,200.0,Very Good,Budget,1,0
+Daily Spot Jayanagar,No,No,4.0,117,"Pub, Bar",1200.0,Very Good,Premium,0,0
+Bite Diner Whitefield,Yes,No,3.7,184,Casual Dining,800.0,Good,Mid-Range,1,0
+Hungry Express,Yes,No,3.6,293,Quick Bites,350.0,Good,Budget,1,0
+Hungry Adda Hsr,Yes,Yes,3.5,237,Casual Dining,1500.0,Good,Premium,1,1
+Flavors Of Kitchen Whitefield,Yes,No,4.2,414,Quick Bites,350.0,Very Good,Budget,1,0
+Urban Dhaba,Yes,No,3.5,168,Delivery,300.0,Good,Budget,1,0
+Golden Point Btm,Yes,No,4.3,321,Casual Dining,2500.0,Very Good,Luxury,1,0
+Urban Junction Indiranagar,Yes,No,3.4,334,Delivery,300.0,Average,Budget,1,0
+The Corner,Yes,No,4.0,1078,Casual Dining,1000.0,Very Good,Premium,1,0
+Spice Point Indiranagar,Yes,No,4.1,240,Delivery,400.0,Very Good,Budget,1,0
+Green Bistro Hsr,Yes,No,3.7,775,Quick Bites,500.0,Good,Mid-Range,1,0
+Bite Dhaba Jayanagar,Yes,No,4.5,12,Casual Dining,800.0,Exceptional,Mid-Range,1,0
+Urban Point,Yes,No,3.9,50,Quick Bites,200.0,Good,Budget,1,0
+Street Kitchen Koramangala,No,No,4.0,122,Casual Dining,1500.0,Very Good,Premium,0,0
+Green House Btm,Yes,No,3.8,702,Casual Dining,1000.0,Good,Premium,1,0
+Little Treats,No,No,4.0,29,Quick Bites,300.0,Very Good,Budget,0,0
+Bite Dhaba,No,No,3.8,145,Quick Bites,400.0,Good,Budget,0,0
+Flavors Of Adda,Yes,No,4.2,540,Delivery,350.0,Very Good,Budget,1,0
+Green Bistro Whitefield,Yes,Yes,4.8,89,Casual Dining,2500.0,Exceptional,Luxury,1,1
+Golden Dhaba Indiranagar,No,Yes,4.8,439,Casual Dining,2200.0,Exceptional,Luxury,0,1
+Hungry Bistro Jp Nagar,No,Yes,4.9,84,Casual Dining,1500.0,Exceptional,Premium,0,1
+Spice Diner,Yes,No,4.3,726,Casual Dining,800.0,Very Good,Mid-Range,1,0
+Desi Spot,Yes,No,4.7,420,Casual Dining,2500.0,Exceptional,Luxury,1,0
+Spice Dhaba Whitefield,Yes,Yes,4.4,1159,Cafe,1000.0,Very Good,Premium,1,1
+Golden Adda,Yes,No,3.6,99,Dessert Parlor,400.0,Good,Budget,1,0
+Spice Point Jp Nagar,Yes,No,4.0,329,Quick Bites,600.0,Very Good,Mid-Range,1,0
+Desi Dhaba Jayanagar,Yes,No,3.7,338,Cafe,500.0,Good,Mid-Range,1,0
+Little House,No,No,3.6,1059,Dessert Parlor,700.0,Good,Mid-Range,0,0
+Urban Adda,Yes,Yes,4.7,816,Casual Dining,2200.0,Exceptional,Luxury,1,1
+Green Spot Btm,Yes,No,4.3,139,"Pub, Bar",2200.0,Very Good,Luxury,1,0
+Daily House Hsr,Yes,No,4.6,786,Casual Dining,1800.0,Exceptional,Luxury,1,0
+Bite Express Hsr,No,No,4.6,320,Cafe,1000.0,Exceptional,Premium,0,0
+Flavors Of Corner,Yes,No,4.2,73,Quick Bites,500.0,Very Good,Mid-Range,1,0
+Green Hub Btm,No,Yes,3.8,588,Casual Dining,1000.0,Good,Premium,0,1
+Desi Corner Jayanagar,Yes,No,4.0,1483,Quick Bites,400.0,Very Good,Budget,1,0
+Bite Grill Koramangala,Yes,Yes,4.6,266,Casual Dining,2200.0,Exceptional,Luxury,1,1
+Royal Adda Btm,Yes,No,3.8,649,Bakery,250.0,Good,Budget,1,0
+Hungry House,Yes,No,3.8,144,Casual Dining,1800.0,Good,Luxury,1,0
+Green Kitchen Btm,Yes,No,4.1,298,Cafe,700.0,Very Good,Mid-Range,1,0
+Daily Dhaba Jayanagar,Yes,Yes,4.5,100,Casual Dining,800.0,Exceptional,Mid-Range,1,1
+Urban Adda Btm,No,No,3.9,466,Quick Bites,300.0,Good,Budget,0,0
+Desi Treats Indiranagar,No,Yes,4.5,79,Casual Dining,2200.0,Exceptional,Luxury,0,1
+Urban Express Btm,Yes,No,4.2,188,Cafe,500.0,Very Good,Mid-Range,1,0
+Urban Dhaba Jp Nagar,Yes,Yes,4.5,489,Casual Dining,1800.0,Exceptional,Luxury,1,1
+Little Adda Btm,Yes,No,4.6,54,Quick Bites,300.0,Exceptional,Budget,1,0
+Green Treats,No,Yes,4.5,132,Casual Dining,2500.0,Exceptional,Luxury,0,1
+Flavors Of Treats Hsr,No,No,3.8,2026,Quick Bites,600.0,Good,Mid-Range,0,0
+Daily Dhaba Jp Nagar,Yes,No,4.2,63,Cafe,700.0,Very Good,Mid-Range,1,0
+Desi Treats,No,No,4.0,72,Beverage Shop,500.0,Very Good,Mid-Range,0,0
+Taste Of Spot,Yes,No,3.6,518,Quick Bites,300.0,Good,Budget,1,0
+Little Kitchen,No,No,3.7,892,Quick Bites,250.0,Good,Budget,0,0
+Daily Point Btm,Yes,No,4.0,112,Delivery,200.0,Very Good,Budget,1,0
+Taste Of Corner,No,No,3.7,182,Quick Bites,250.0,Good,Budget,0,0
+Street Corner Whitefield,Yes,Yes,4.3,1989,Casual Dining,1000.0,Very Good,Premium,1,1
+Bite House,Yes,No,3.3,77,Quick Bites,250.0,Average,Budget,1,0
+Flavors Of House Jp Nagar,No,No,3.1,361,Quick Bites,300.0,Average,Budget,0,0
+Hungry Dhaba Hsr,Yes,No,3.6,754,Quick Bites,200.0,Good,Budget,1,0
+Bite Hub Hsr,Yes,No,4.4,291,Casual Dining,800.0,Very Good,Mid-Range,1,0
+Bite Corner Indiranagar,Yes,No,4.1,784,Quick Bites,600.0,Very Good,Mid-Range,1,0
+Spice Adda Jayanagar,Yes,No,4.2,557,Cafe,800.0,Very Good,Mid-Range,1,0
+Spice Spot Koramangala,Yes,No,3.8,164,Cafe,700.0,Good,Mid-Range,1,0
+Urban Bistro Btm,No,Yes,4.3,642,Casual Dining,1000.0,Very Good,Premium,0,1
+Royal Dhaba Indiranagar,Yes,No,4.1,263,Bakery,500.0,Very Good,Mid-Range,1,0
+The House,Yes,No,3.5,74,Quick Bites,600.0,Good,Mid-Range,1,0
+Royal Corner,Yes,Yes,4.7,1326,Cafe,600.0,Exceptional,Mid-Range,1,1
+Street Express Indiranagar,No,No,3.5,873,Quick Bites,250.0,Good,Budget,0,0
+Green Point,Yes,No,3.8,674,Quick Bites,500.0,Good,Mid-Range,1,0
+Street Treats Jp Nagar,Yes,No,3.6,442,Quick Bites,300.0,Good,Budget,1,0
+Bite Dhaba Whitefield,Yes,No,3.8,73,Dessert Parlor,800.0,Good,Mid-Range,1,0
+Spice Express,Yes,No,4.4,539,Casual Dining,2200.0,Very Good,Luxury,1,0
+Little Kitchen Btm,Yes,No,3.6,504,Quick Bites,400.0,Good,Budget,1,0
+Daily Dhaba Indiranagar,Yes,No,3.7,89,Quick Bites,400.0,Good,Budget,1,0
+Green Junction,Yes,No,4.3,235,Quick Bites,250.0,Very Good,Budget,1,0
+Nagarjuna,Yes,Yes,4.2,2700,Casual Dining,800.0,Very Good,Mid-Range,1,1
+Taste Of House Jp Nagar,No,No,3.5,163,Quick Bites,400.0,Good,Budget,0,0
+Hungry Treats,No,Yes,3.9,173,Casual Dining,1200.0,Good,Premium,0,1
+Hungry Point Whitefield,No,No,3.8,495,Casual Dining,1500.0,Good,Premium,0,0
+Desi Junction Whitefield,Yes,No,4.1,1086,Quick Bites,400.0,Very Good,Budget,1,0
+The Bistro Hsr,Yes,No,3.7,609,Quick Bites,400.0,Good,Budget,1,0
+The Corner Jayanagar,Yes,No,4.0,377,Quick Bites,200.0,Very Good,Budget,1,0
+Green Corner Btm,No,No,3.1,897,Cafe,400.0,Average,Budget,0,0
+Flavors Of Bistro,Yes,No,4.1,358,Dessert Parlor,1000.0,Very Good,Premium,1,0
+Street House Hsr,Yes,No,3.9,601,Delivery,250.0,Good,Budget,1,0
+The House Whitefield,Yes,No,4.0,43,Delivery,400.0,Very Good,Budget,1,0
+Taste Of Dhaba,Yes,No,4.1,117,Quick Bites,250.0,Very Good,Budget,1,0
+The House Jp Nagar,Yes,No,3.4,542,Cafe,400.0,Average,Budget,1,0
+The Point Indiranagar,Yes,No,3.4,226,Quick Bites,250.0,Average,Budget,1,0
+Golden Spot,No,No,3.9,2024,Quick Bites,600.0,Good,Mid-Range,0,0
+Royal Hub Hsr,No,No,3.9,364,Quick Bites,600.0,Good,Mid-Range,0,0
+Golden Grill Whitefield,Yes,No,3.7,210,Quick Bites,350.0,Good,Budget,1,0
+Daily Dhaba Btm,Yes,No,3.8,362,Quick Bites,400.0,Good,Budget,1,0
+Spice Bistro Koramangala,Yes,No,3.5,80,Quick Bites,350.0,Good,Budget,1,0
+Golden Diner Jp Nagar,Yes,Yes,4.2,223,Casual Dining,1000.0,Very Good,Premium,1,1
+Golden House,Yes,No,3.9,13,Cafe,800.0,Good,Mid-Range,1,0
+Urban Dhaba Jayanagar,Yes,No,4.0,886,Quick Bites,400.0,Very Good,Budget,1,0
+Golden Kitchen Jp Nagar,No,No,3.6,393,Delivery,500.0,Good,Mid-Range,0,0
+Daily Treats Jp Nagar,No,No,3.8,547,Casual Dining,800.0,Good,Mid-Range,0,0
+Urban Treats Jp Nagar,Yes,No,3.7,96,Quick Bites,300.0,Good,Budget,1,0
+Bite Dhaba Koramangala,Yes,Yes,4.0,273,Casual Dining,800.0,Very Good,Mid-Range,1,1
+Chai Point,Yes,No,3.9,1100,Beverage Shop,250.0,Good,Budget,1,0
+Taste Of Corner Jp Nagar,No,No,2.8,83,Delivery,200.0,Average,Budget,0,0
+The Spot Whitefield,Yes,Yes,4.1,1139,Casual Dining,1000.0,Very Good,Premium,1,1
+Green Grill Whitefield,No,Yes,3.8,408,Casual Dining,800.0,Good,Mid-Range,0,1
+Royal Express Koramangala,Yes,No,2.9,1426,Quick Bites,250.0,Average,Budget,1,0
+Little Kitchen Whitefield,Yes,Yes,4.6,352,Casual Dining,1800.0,Exceptional,Luxury,1,1
+The Adda Btm,Yes,No,4.0,74,Quick Bites,250.0,Very Good,Budget,1,0
+Little Express,Yes,No,3.9,737,Bakery,400.0,Good,Budget,1,0
+Bite Bistro,Yes,No,4.6,444,Cafe,400.0,Exceptional,Budget,1,0
+Spice Junction Hsr,Yes,No,4.1,305,"Pub, Bar",2500.0,Very Good,Luxury,1,0
+Daily House Jayanagar,Yes,No,3.9,907,Quick Bites,300.0,Good,Budget,1,0
+Royal Junction,Yes,Yes,4.2,56,Cafe,800.0,Very Good,Mid-Range,1,1
+Flavors Of Diner Koramangala,Yes,No,3.7,357,Quick Bites,500.0,Good,Mid-Range,1,0
+Spice Kitchen,Yes,No,3.8,167,Quick Bites,250.0,Good,Budget,1,0
+Desi Point Jp Nagar,No,No,4.6,420,Dessert Parlor,1000.0,Exceptional,Premium,0,0
+Green Grill Indiranagar,Yes,No,3.7,596,Cafe,400.0,Good,Budget,1,0
+Hungry Junction Koramangala,Yes,Yes,4.0,259,Cafe,600.0,Very Good,Mid-Range,1,1
+Flavors Of Dhaba Btm,Yes,No,3.6,257,Beverage Shop,250.0,Good,Budget,1,0
+Desi Corner Koramangala,Yes,No,3.9,30,Quick Bites,600.0,Good,Mid-Range,1,0
+Royal Treats Whitefield,Yes,No,4.5,175,Casual Dining,1200.0,Exceptional,Premium,1,0
+The Grill,Yes,No,3.8,622,Quick Bites,350.0,Good,Budget,1,0
+Little Point Jp Nagar,Yes,No,3.9,137,Quick Bites,350.0,Good,Budget,1,0
+Street Spot Jayanagar,No,No,3.0,470,Quick Bites,300.0,Average,Budget,0,0
+Urban Point Koramangala,No,No,4.4,921,Delivery,300.0,Very Good,Budget,0,0
+Golden Corner Jayanagar,No,No,3.3,14,Quick Bites,200.0,Average,Budget,0,0
+Royal Grill,Yes,No,3.9,86,Cafe,700.0,Good,Mid-Range,1,0
+Golden Point Indiranagar,Yes,Yes,4.9,47,Casual Dining,1200.0,Exceptional,Premium,1,1
+Golden Hub Whitefield,Yes,No,4.1,657,"Pub, Bar",1000.0,Very Good,Premium,1,0
+Street Grill Indiranagar,No,No,4.1,604,Delivery,500.0,Very Good,Mid-Range,0,0
+Street Corner Jp Nagar,Yes,No,4.0,217,Quick Bites,400.0,Very Good,Budget,1,0
+Hungry Bistro,Yes,No,3.4,12,Quick Bites,600.0,Average,Mid-Range,1,0
+Green Adda Indiranagar,Yes,No,3.7,265,Cafe,1000.0,Good,Premium,1,0
+Royal House Koramangala,Yes,No,3.8,135,Delivery,200.0,Good,Budget,1,0
+Barbeque Nation,No,No,3.4,242,Quick Bites,500.0,Average,Mid-Range,0,0
+The Treats,No,Yes,4.9,691,Casual Dining,1500.0,Exceptional,Premium,0,1
+Taste Of Express Jayanagar,Yes,No,3.4,595,Quick Bites,500.0,Average,Mid-Range,1,0
+Bite Corner,Yes,No,3.5,91,Quick Bites,200.0,Good,Budget,1,0
+Taste Of Adda Indiranagar,Yes,No,4.1,310,Casual Dining,1000.0,Very Good,Premium,1,0
+Taste Of Spot Hsr,No,No,3.7,1726,Quick Bites,600.0,Good,Mid-Range,0,0
+Green Junction Indiranagar,No,No,3.8,1381,Delivery,300.0,Good,Budget,0,0
+Golden Treats Btm,Yes,Yes,4.6,69,Casual Dining,1500.0,Exceptional,Premium,1,1
+Royal Express,Yes,No,4.8,725,"Pub, Bar",1800.0,Exceptional,Luxury,1,0
+Desi Bistro Btm,Yes,No,4.0,417,Quick Bites,250.0,Very Good,Budget,1,0
+Daily Point,Yes,Yes,4.3,373,Casual Dining,1000.0,Very Good,Premium,1,1
+Bite Point Koramangala,No,No,3.6,187,Delivery,400.0,Good,Budget,0,0
+The Spot Btm,No,No,3.2,192,Delivery,400.0,Average,Budget,0,0
+Spice Corner,Yes,Yes,4.9,414,Casual Dining,2500.0,Exceptional,Luxury,1,1
+Windmills Craftworks,No,Yes,4.6,3100,"Pub, Bar",2200.0,Exceptional,Luxury,0,1
+Daily Express Btm,Yes,No,3.6,12,Quick Bites,400.0,Good,Budget,1,0
+Taste Of Diner Koramangala,No,No,3.9,12,Quick Bites,200.0,Good,Budget,0,0
+The Express Koramangala,No,No,3.5,364,Quick Bites,300.0,Good,Budget,0,0
+Truffles,Yes,No,3.9,123,Quick Bites,600.0,Good,Mid-Range,1,0
+Urban Adda Hsr,Yes,No,4.5,418,Cafe,500.0,Exceptional,Mid-Range,1,0
+Spice Hub,No,No,3.9,188,Quick Bites,300.0,Good,Budget,0,0
+Desi Kitchen Whitefield,Yes,No,3.8,536,Quick Bites,300.0,Good,Budget,1,0
+Flavors Of Junction Whitefield,Yes,No,3.3,110,Quick Bites,600.0,Average,Mid-Range,1,0
+Royal Hub,Yes,No,4.0,164,Quick Bites,600.0,Very Good,Mid-Range,1,0
+Spice Diner Btm,No,Yes,3.8,175,Casual Dining,1200.0,Good,Premium,0,1
+Daily Diner Jayanagar,Yes,No,3.5,290,Quick Bites,250.0,Good,Budget,1,0
+Desi Express Indiranagar,Yes,No,4.1,216,Bakery,300.0,Very Good,Budget,1,0
+Little House Jayanagar,Yes,No,3.4,273,Quick Bites,300.0,Average,Budget,1,0
+Royal Corner Jp Nagar,Yes,No,4.1,120,Dessert Parlor,600.0,Very Good,Mid-Range,1,0
+Bite Point Whitefield,No,No,4.4,1630,Casual Dining,1800.0,Very Good,Luxury,0,0
+Desi Adda Whitefield,Yes,Yes,4.1,14,Casual Dining,1500.0,Very Good,Premium,1,1
+Hungry Hub Indiranagar,Yes,No,3.5,37,Casual Dining,1200.0,Good,Premium,1,0
+Bite Kitchen Koramangala,No,No,4.1,27,Quick Bites,200.0,Very Good,Budget,0,0
+Street Diner Indiranagar,Yes,No,3.8,41,Quick Bites,250.0,Good,Budget,1,0
+Golden House Btm,Yes,No,3.9,77,Casual Dining,2200.0,Good,Luxury,1,0
+Urban Corner Jp Nagar,Yes,Yes,4.4,1046,Casual Dining,1500.0,Very Good,Premium,1,1
+Royal Diner Whitefield,Yes,No,3.4,171,Beverage Shop,350.0,Average,Budget,1,0
+Hungry Dhaba Btm,Yes,Yes,4.4,207,Casual Dining,1500.0,Very Good,Premium,1,1
+Green Adda Btm,No,Yes,4.9,65,Casual Dining,1800.0,Exceptional,Luxury,0,1
+Taste Of Dhaba Koramangala,No,No,4.3,228,Quick Bites,400.0,Very Good,Budget,0,0
+Golden Diner Btm,Yes,No,4.1,272,Cafe,400.0,Very Good,Budget,1,0
+Daily Kitchen Koramangala,Yes,No,4.1,42,Cafe,500.0,Very Good,Mid-Range,1,0
+Urban Kitchen Hsr,No,No,3.9,1082,Quick Bites,400.0,Good,Budget,0,0
+Bite Corner Btm,Yes,No,4.0,1230,Delivery,400.0,Very Good,Budget,1,0
+Royal Treats Koramangala,Yes,Yes,3.9,305,Dessert Parlor,800.0,Good,Mid-Range,1,1
+Bite House Jayanagar,Yes,Yes,4.4,484,"Pub, Bar",1800.0,Very Good,Luxury,1,1
+Flavors Of Dhaba Hsr,Yes,No,4.3,199,Quick Bites,300.0,Very Good,Budget,1,0
+Desi Corner,Yes,No,3.4,141,Quick Bites,300.0,Average,Budget,1,0
+Desi Spot Jp Nagar,Yes,No,4.3,21,Delivery,600.0,Very Good,Mid-Range,1,0
+Urban Hub Whitefield,No,No,3.9,1244,Delivery,250.0,Good,Budget,0,0
+Green Express Indiranagar,Yes,No,3.6,1313,Quick Bites,200.0,Good,Budget,1,0
+The Adda Jayanagar,Yes,No,3.8,100,Quick Bites,200.0,Good,Budget,1,0
+Green Corner Whitefield,Yes,No,3.6,382,Bakery,400.0,Good,Budget,1,0
+Bite House Jp Nagar,Yes,Yes,4.2,206,Casual Dining,1000.0,Very Good,Premium,1,1
+Green Point Hsr,Yes,No,3.7,321,Quick Bites,350.0,Good,Budget,1,0
+Flavors Of Treats,Yes,No,3.6,512,Quick Bites,300.0,Good,Budget,1,0
+The Dhaba,Yes,No,4.0,86,Quick Bites,300.0,Very Good,Budget,1,0
+Meghana Foods,Yes,No,4.4,3900,Casual Dining,600.0,Very Good,Mid-Range,1,0
+Spice Junction Koramangala,Yes,No,4.4,79,Quick Bites,300.0,Very Good,Budget,1,0
+Hungry Dhaba,Yes,No,4.5,735,Casual Dining,1500.0,Exceptional,Premium,1,0
+Golden Adda Indiranagar,Yes,No,3.8,118,Cafe,700.0,Good,Mid-Range,1,0
+Street Treats Btm,No,No,4.1,221,Dessert Parlor,800.0,Very Good,Mid-Range,0,0
+Royal Spot,Yes,No,3.6,236,Cafe,400.0,Good,Budget,1,0
+Desi Hub,Yes,No,4.1,145,Cafe,400.0,Very Good,Budget,1,0
+Desi House Koramangala,Yes,Yes,3.8,109,Casual Dining,1200.0,Good,Premium,1,1
+Bite Corner Koramangala,No,No,4.2,202,Quick Bites,350.0,Very Good,Budget,0,0
+Taste Of Junction,Yes,No,3.9,22,Quick Bites,350.0,Good,Budget,1,0
+The Kitchen Koramangala,No,No,4.0,1262,Bakery,200.0,Very Good,Budget,0,0
+Bite Kitchen Indiranagar,Yes,Yes,4.7,495,Casual Dining,2200.0,Exceptional,Luxury,1,1
+Little Hub,Yes,No,4.2,614,Dessert Parlor,700.0,Very Good,Mid-Range,1,0
+Hungry Adda Koramangala,Yes,No,3.6,31,Beverage Shop,400.0,Good,Budget,1,0
+Bite Point,Yes,Yes,4.6,804,Casual Dining,1800.0,Exceptional,Luxury,1,1
+Golden Grill,Yes,Yes,4.9,12,Casual Dining,1800.0,Exceptional,Luxury,1,1
+Street Hub Indiranagar,No,No,3.4,255,Quick Bites,500.0,Average,Mid-Range,0,0
+Taste Of Express Btm,Yes,Yes,4.1,402,Cafe,1000.0,Very Good,Premium,1,1
+Daily Spot Jp Nagar,Yes,No,3.5,1194,Quick Bites,350.0,Good,Budget,1,0
+Golden Corner,Yes,No,4.1,203,Delivery,400.0,Very Good,Budget,1,0
+The Point,Yes,No,4.2,371,Cafe,800.0,Very Good,Mid-Range,1,0
+Urban Hub Jp Nagar,No,No,3.6,117,Quick Bites,600.0,Good,Mid-Range,0,0
+Taste Of Bistro Btm,No,No,3.5,805,Quick Bites,200.0,Good,Budget,0,0
+Daily Dhaba Hsr,Yes,No,4.0,856,Casual Dining,1800.0,Very Good,Luxury,1,0
+The Dhaba Indiranagar,Yes,No,3.8,26,Delivery,500.0,Good,Mid-Range,1,0
+Royal Bistro,No,No,4.3,70,Casual Dining,1000.0,Very Good,Premium,0,0
+Bite Kitchen,No,No,4.4,58,Bakery,350.0,Very Good,Budget,0,0
+Spice Adda Koramangala,No,No,4.0,124,Quick Bites,300.0,Very Good,Budget,0,0
+Little Adda Koramangala,No,No,3.5,370,Dessert Parlor,500.0,Good,Mid-Range,0,0
+Daily Bistro Indiranagar,Yes,No,3.9,211,Quick Bites,350.0,Good,Budget,1,0
+Hungry Diner Whitefield,No,Yes,4.4,789,Cafe,600.0,Very Good,Mid-Range,0,1
+Flavors Of Express Jp Nagar,Yes,Yes,4.9,262,"Pub, Bar",1500.0,Exceptional,Premium,1,1
+Little Grill Whitefield,Yes,No,4.1,173,Cafe,1000.0,Very Good,Premium,1,0
+Little Bistro Whitefield,No,Yes,3.9,1070,Cafe,700.0,Good,Mid-Range,0,1
+Green Dhaba Whitefield,Yes,Yes,4.6,522,"Pub, Bar",1200.0,Exceptional,Premium,1,1
+Street Bistro Jp Nagar,No,Yes,3.7,12,Casual Dining,1000.0,Good,Premium,0,1
+Hungry Kitchen,No,No,3.0,189,Beverage Shop,350.0,Average,Budget,0,0
+Little Junction Whitefield,Yes,No,4.0,178,Dessert Parlor,800.0,Very Good,Mid-Range,1,0
+Street Treats Jayanagar,No,No,3.0,601,Delivery,200.0,Average,Budget,0,0
+Desi Junction Jayanagar,Yes,Yes,4.5,13,Casual Dining,1800.0,Exceptional,Luxury,1,1
+Flavors Of Express,No,Yes,4.5,844,Casual Dining,1000.0,Exceptional,Premium,0,1
+Daily House,No,Yes,3.9,433,Casual Dining,1000.0,Good,Premium,0,1
+Desi Spot Whitefield,Yes,No,3.5,283,Dessert Parlor,600.0,Good,Mid-Range,1,0
+The Point Koramangala,Yes,No,3.4,220,Casual Dining,1200.0,Average,Premium,1,0
+Desi Adda Btm,Yes,Yes,4.5,600,Casual Dining,1200.0,Exceptional,Premium,1,1
+Daily Hub,No,Yes,4.6,614,Casual Dining,2500.0,Exceptional,Luxury,0,1
+Daily Corner Koramangala,Yes,No,4.2,265,Quick Bites,600.0,Very Good,Mid-Range,1,0
+Flavors Of Kitchen,Yes,Yes,4.5,344,Casual Dining,800.0,Exceptional,Mid-Range,1,1
+Golden Kitchen,Yes,No,4.0,290,Cafe,400.0,Very Good,Budget,1,0
+Taste Of Hub Hsr,Yes,No,3.6,68,Delivery,200.0,Good,Budget,1,0
+Hungry Bistro Whitefield,Yes,Yes,4.6,342,Casual Dining,1000.0,Exceptional,Premium,1,1
+The House Jayanagar,No,No,3.5,377,"Pub, Bar",1200.0,Good,Premium,0,0
+Daily Diner,Yes,Yes,4.7,139,Casual Dining,2200.0,Exceptional,Luxury,1,1
+Desi Treats Whitefield,Yes,Yes,4.7,1851,Casual Dining,1000.0,Exceptional,Premium,1,1
+Royal Corner Btm,Yes,No,3.8,176,Beverage Shop,200.0,Good,Budget,1,0
+Street Junction Hsr,No,No,3.8,621,Cafe,600.0,Good,Mid-Range,0,0
+Street House,Yes,No,3.7,434,Cafe,600.0,Good,Mid-Range,1,0
+Daily Spot Btm,Yes,No,3.8,112,Quick Bites,200.0,Good,Budget,1,0
+Spice Treats Indiranagar,Yes,No,3.9,224,Cafe,600.0,Good,Mid-Range,1,0
+Golden Bistro Jp Nagar,No,No,3.4,1011,Bakery,200.0,Average,Budget,0,0
+Little Grill Jayanagar,Yes,No,3.8,113,Cafe,500.0,Good,Mid-Range,1,0
+Royal Hub Whitefield,Yes,No,3.7,527,Quick Bites,300.0,Good,Budget,1,0
+Desi Hub Jayanagar,Yes,No,4.3,52,Cafe,800.0,Very Good,Mid-Range,1,0
+Spice Point Jayanagar,Yes,No,3.3,12,Cafe,800.0,Average,Mid-Range,1,0
+Little Point Indiranagar,Yes,No,3.5,289,Bakery,400.0,Good,Budget,1,0
+Daily Corner,No,No,3.6,19,Beverage Shop,250.0,Good,Budget,0,0
+The Corner Btm,No,No,3.4,295,Quick Bites,300.0,Average,Budget,0,0
+Little Junction Btm,Yes,No,4.1,474,Casual Dining,2500.0,Very Good,Luxury,1,0
+Taste Of Grill Koramangala,Yes,Yes,4.0,112,Casual Dining,800.0,Very Good,Mid-Range,1,1
+Street Adda Jayanagar,Yes,No,3.4,806,Cafe,800.0,Average,Mid-Range,1,0
+Hungry Kitchen Hsr,No,No,3.8,146,Beverage Shop,500.0,Good,Mid-Range,0,0
+Green Hub Indiranagar,Yes,Yes,4.4,326,Casual Dining,1000.0,Very Good,Premium,1,1
+Royal Corner Koramangala,Yes,No,4.5,732,Delivery,350.0,Exceptional,Budget,1,0
+Bite Kitchen Whitefield,Yes,No,3.8,1454,Delivery,300.0,Good,Budget,1,0
+Street Dhaba,Yes,No,4.0,21,Quick Bites,250.0,Very Good,Budget,1,0
+Urban Dhaba Whitefield,No,No,3.6,852,Bakery,250.0,Good,Budget,0,0
+Hungry Grill Indiranagar,Yes,No,4.4,227,Quick Bites,400.0,Very Good,Budget,1,0
+Desi Express Koramangala,Yes,No,4.1,469,Quick Bites,300.0,Very Good,Budget,1,0
+Desi Kitchen Hsr,Yes,No,4.0,435,Quick Bites,600.0,Very Good,Mid-Range,1,0
+Urban Kitchen Jp Nagar,Yes,No,3.7,443,Delivery,200.0,Good,Budget,1,0
+Royal Diner Koramangala,Yes,No,3.6,247,Quick Bites,200.0,Good,Budget,1,0
+Royal Bistro Whitefield,No,No,4.1,749,Delivery,600.0,Very Good,Mid-Range,0,0
+Hungry Express Indiranagar,Yes,No,3.5,94,Quick Bites,250.0,Good,Budget,1,0
+Little Grill,Yes,No,3.9,422,Delivery,200.0,Good,Budget,1,0
+Green Treats Hsr,Yes,No,3.6,792,Quick Bites,400.0,Good,Budget,1,0
+Urban Grill Btm,Yes,No,3.5,852,Quick Bites,600.0,Good,Mid-Range,1,0
+Daily Corner Hsr,Yes,No,4.0,151,Quick Bites,250.0,Very Good,Budget,1,0
+Green Diner Jp Nagar,Yes,No,4.1,1108,Quick Bites,200.0,Very Good,Budget,1,0
+Desi Grill Jayanagar,Yes,Yes,4.9,178,Casual Dining,1800.0,Exceptional,Luxury,1,1
+Spice Hub Indiranagar,Yes,No,3.5,271,Quick Bites,200.0,Good,Budget,1,0
+Spice Corner Koramangala,No,No,4.4,217,Casual Dining,2500.0,Very Good,Luxury,0,0
+Kfc,Yes,No,3.8,1800,Quick Bites,450.0,Good,Mid-Range,1,0
+Urban House Jp Nagar,Yes,No,3.4,111,Quick Bites,600.0,Average,Mid-Range,1,0
+Golden Bistro,No,No,3.5,145,Quick Bites,350.0,Good,Budget,0,0
+Golden Bistro Jayanagar,Yes,No,4.2,1129,Delivery,200.0,Very Good,Budget,1,0
+Little Adda Jayanagar,Yes,No,3.3,709,Quick Bites,400.0,Average,Budget,1,0
+Glen'S Bakehouse,Yes,No,4.4,1700,Bakery,600.0,Very Good,Mid-Range,1,0
+Hungry Grill Jayanagar,Yes,Yes,4.4,313,Casual Dining,1500.0,Very Good,Premium,1,1
+Green Bistro Jp Nagar,Yes,No,4.3,349,Quick Bites,600.0,Very Good,Mid-Range,1,0
+Empire Restaurant,Yes,Yes,4.1,4100,Casual Dining,750.0,Very Good,Mid-Range,1,1
+Bite Junction Btm,No,No,3.4,656,Quick Bites,250.0,Average,Budget,0,0
+Royal Diner Jayanagar,Yes,Yes,4.3,424,Casual Dining,1800.0,Very Good,Luxury,1,1
+Royal Point,Yes,No,3.8,354,Casual Dining,1000.0,Good,Premium,1,0
+Green House Whitefield,Yes,No,4.5,12,Casual Dining,2200.0,Exceptional,Luxury,1,0
+Hungry Kitchen Btm,Yes,No,4.3,609,Delivery,250.0,Very Good,Budget,1,0
+Golden Bistro Indiranagar,No,Yes,4.2,338,Casual Dining,800.0,Very Good,Mid-Range,0,1
+Green Corner,Yes,No,3.2,336,Beverage Shop,300.0,Average,Budget,1,0
+Taste Of House Indiranagar,No,No,3.5,597,Bakery,250.0,Good,Budget,0,0
+Urban Corner Btm,Yes,No,3.9,93,Cafe,700.0,Good,Mid-Range,1,0
+Royal Dhaba Btm,Yes,No,4.2,81,Cafe,600.0,Very Good,Mid-Range,1,0
+Daily Express Hsr,No,No,3.5,202,Casual Dining,2200.0,Good,Luxury,0,0
+Flavors Of Spot Jp Nagar,No,No,3.4,563,Delivery,600.0,Average,Mid-Range,0,0
+Urban Bistro Jayanagar,Yes,No,4.5,109,Casual Dining,2500.0,Exceptional,Luxury,1,0
+Desi Diner Hsr,Yes,No,3.6,918,Quick Bites,300.0,Good,Budget,1,0
+Taste Of Grill,Yes,No,4.2,76,Quick Bites,350.0,Very Good,Budget,1,0
+Urban Spot Jp Nagar,Yes,No,3.9,12,Quick Bites,250.0,Good,Budget,1,0
+Hungry Point,No,No,3.7,186,Quick Bites,400.0,Good,Budget,0,0
+Taste Of Treats Jayanagar,Yes,No,3.6,121,Cafe,800.0,Good,Mid-Range,1,0
+Urban Treats,Yes,Yes,4.7,289,Casual Dining,1800.0,Exceptional,Luxury,1,1
+Green Bistro,Yes,No,4.0,177,Quick Bites,500.0,Very Good,Mid-Range,1,0
+Taste Of Express Indiranagar,No,No,3.9,708,Dessert Parlor,400.0,Good,Budget,0,0
+Golden Treats,No,Yes,3.6,245,Casual Dining,800.0,Good,Mid-Range,0,1
+Hungry Corner Koramangala,Yes,No,3.9,95,Quick Bites,250.0,Good,Budget,1,0
+Bite Junction Jp Nagar,Yes,No,3.5,430,Quick Bites,600.0,Good,Mid-Range,1,0
+Bite Express Jp Nagar,Yes,No,3.9,437,Cafe,500.0,Good,Mid-Range,1,0
+Royal Treats,Yes,No,4.1,337,Cafe,500.0,Very Good,Mid-Range,1,0
+Smoor,No,No,3.4,535,Quick Bites,250.0,Average,Budget,0,0
+Royal Bistro Indiranagar,Yes,No,4.1,13,Quick Bites,400.0,Very Good,Budget,1,0
+Urban Kitchen,No,No,4.0,440,Quick Bites,200.0,Very Good,Budget,0,0
+Little House Hsr,No,Yes,4.2,165,Casual Dining,2200.0,Very Good,Luxury,0,1
+Daily Dhaba,Yes,No,4.4,1792,Casual Dining,800.0,Very Good,Mid-Range,1,0
+The Treats Jp Nagar,Yes,No,4.4,226,Cafe,400.0,Very Good,Budget,1,0
+The Bistro Jp Nagar,Yes,No,4.3,289,Casual Dining,2500.0,Very Good,Luxury,1,0
+Desi Grill,Yes,No,4.0,146,Quick Bites,250.0,Very Good,Budget,1,0
+Golden Junction,Yes,No,2.9,232,Quick Bites,600.0,Average,Mid-Range,1,0
+Flavors Of Diner Indiranagar,Yes,Yes,4.9,48,"Pub, Bar",1800.0,Exceptional,Luxury,1,1
+Urban Spot,No,No,3.9,567,Quick Bites,500.0,Good,Mid-Range,0,0
+Street Adda Hsr,Yes,No,3.9,26,Quick Bites,400.0,Good,Budget,1,0
+Spice House Koramangala,No,No,3.7,477,Casual Dining,2500.0,Good,Luxury,0,0
+Flavors Of Hub,Yes,No,4.3,607,Cafe,1000.0,Very Good,Premium,1,0
+Bite Adda,Yes,No,4.2,822,Quick Bites,600.0,Very Good,Mid-Range,1,0
+Hungry Corner,Yes,No,3.7,541,Cafe,600.0,Good,Mid-Range,1,0
+Bite Spot Hsr,No,No,4.0,1221,Delivery,350.0,Very Good,Budget,0,0
+Desi Junction Indiranagar,Yes,No,3.7,190,Delivery,400.0,Good,Budget,1,0
+Flavors Of Hub Whitefield,Yes,No,4.0,285,Casual Dining,1200.0,Very Good,Premium,1,0
+Green Point Koramangala,Yes,No,3.6,12,Cafe,700.0,Good,Mid-Range,1,0
+The Bistro Whitefield,Yes,No,3.8,60,Dessert Parlor,400.0,Good,Budget,1,0
+Little House Jp Nagar,No,No,3.8,1195,Cafe,500.0,Good,Mid-Range,0,0
+Spice House Hsr,Yes,No,4.5,831,Casual Dining,2500.0,Exceptional,Luxury,1,0
+Spice Treats Whitefield,Yes,Yes,4.9,962,Casual Dining,1800.0,Exceptional,Luxury,1,1

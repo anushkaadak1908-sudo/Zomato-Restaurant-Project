@@ -1,0 +1,1001 @@
+name,online_order,book_table,rate,votes,rest_type,approx_cost(for two people)
+Taste of Grill Jayanagar,No,No,4.0/5,69,Quick Bites,350
+Street Point Jayanagar,No,No,4.0/5,347,Dessert Parlor,600
+The Grill Whitefield,Yes,No,4.0/5,1044,Cafe,800
+Little Adda,No,No,4.0/5,12,Quick Bites,300
+Spice House JP Nagar,Yes,No,4.2/5,429,Quick Bites,600
+Green Point Jayanagar,No,No,3.5/5,509,Casual Dining,"1,200"
+Flavors of Point Indiranagar,Yes,No,4.0/5,220,Quick Bites,400
+Upcoming Outlet 47,Yes,No,-,0,Bakery,300
+Urban Diner Whitefield,Yes,No,4.3/5,513,Quick Bites,600
+Green Bistro Jayanagar,Yes,No,3.3/5,548,Quick Bites,300
+Upcoming Outlet 14,Yes,No,-,0,Delivery,"1,000"
+Daily Bistro BTM,Yes,No,3.6/5,569,Delivery,300
+Hungry Adda,No,No,4.2/5,436,Quick Bites,300
+Street Dhaba JP Nagar,Yes,No,3.7/5,196,Quick Bites,500
+Upcoming Outlet 23,No,No,NEW,0,"Pub, Bar",300
+Flavors of Point,Yes,No,3.6/5,85,Quick Bites,300
+Flavors of Adda BTM,No,No,3.1/5,14,Delivery,600
+Desi Diner JP Nagar,Yes,No,3.7/5,372,Delivery,300
+Little House Indiranagar,No,No,3.9/5,267,Quick Bites,500
+Flavors of House BTM,Yes,Yes,4.5/5,800,"Pub, Bar","1,500"
+Urban Corner Whitefield,Yes,Yes,4.3/5,36,Casual Dining,800
+Upcoming Outlet 41,No,No,,0,Cafe,300
+Green Dhaba Indiranagar,Yes,Yes,4.9/5,522,Casual Dining,"2,200"
+Daily Point Whitefield,Yes,No,3.9/5,701,Quick Bites,350
+Bite Treats BTM,Yes,Yes,4.0/5,272,Cafe,400
+Upcoming Outlet 75,Yes,No,-,0,Cafe,500
+Golden Diner,No,No,3.5/5,465,Quick Bites,600
+Urban Grill JP Nagar,Yes,Yes,4.7/5,19,Casual Dining,"2,200"
+Desi Diner Indiranagar,No,Yes,4.2/5,563,Casual Dining,"1,200"
+Little Corner,No,No,3.9/5,275,Delivery,400
+Upcoming Outlet 76,No,No,,0,Cafe,500
+Taste of Grill JP Nagar,Yes,No,4.2/5,1623,Quick Bites,500
+Urban Point Whitefield,Yes,No,3.5/5,262,Quick Bites,600
+Daily Spot,No,No,4.0/5,12,Dessert Parlor,400
+Daily Grill BTM,No,No,3.5/5,368,Casual Dining,"2,200"
+Third Wave Coffee,No,No,3.1/5,177,Cafe,500
+Street Diner BTM,No,No,4.0/5,831,Quick Bites,350
+Mainland China,Yes,Yes,4.3/5,2200,Casual Dining,"1,700"
+Upcoming Outlet 57,Yes,No,-,0,Dessert Parlor,"1,000"
+Hungry Point Indiranagar,Yes,No,3.2/5,525,Quick Bites,500
+Desi Diner,Yes,No,4.3/5,71,Quick Bites,600
+Golden Dhaba HSR,Yes,No,3.3/5,115,Delivery,350
+Golden Spot Jayanagar,Yes,No,4.2/5,463,Quick Bites,200
+Hungry Grill BTM,No,No,4.0/5,126,Dessert Parlor,600
+Behrouz Biryani,No,No,3.2/5,371,Quick Bites,250
+Desi Spot Jayanagar,No,Yes,4.9/5,145,Casual Dining,"2,200"
+Flavors of Kitchen HSR,Yes,No,3.8/5,192,Quick Bites,600
+Green Dhaba JP Nagar,Yes,No,3.9/5,27,Cafe,400
+Green House,Yes,Yes,4.4/5,109,Casual Dining,"1,500"
+The Junction Koramangala,Yes,Yes,4.1/5,513,Casual Dining,"1,200"
+Royal Kitchen JP Nagar,Yes,No,3.9/5,146,Bakery,250
+Bite Bistro JP Nagar,Yes,No,3.7/5,12,Delivery,300
+Taste of Hub Jayanagar,Yes,No,3.8/5,285,Quick Bites,400
+Royal House Indiranagar,Yes,No,4.0/5,1323,Bakery,250
+Flavors of Adda Indiranagar,No,No,4.6/5,264,"Pub, Bar","2,200"
+Corner House Ice Cream,No,No,4.7/5,829,Casual Dining,"2,500"
+The Bistro Koramangala,Yes,No,4.4/5,24,Quick Bites,600
+Daily Corner Indiranagar,Yes,No,4.0/5,27,Quick Bites,500
+Upcoming Outlet 3,Yes,No,NEW,0,Bakery,800
+Bite Spot,Yes,No,3.7/5,81,Delivery,300
+Taste of Express HSR,Yes,No,4.4/5,122,Quick Bites,300
+McDonald's,No,No,3.7/5,567,Quick Bites,250
+Green Hub Koramangala,No,No,3.9/5,57,Quick Bites,500
+Smally's Resto Cafe,Yes,No,4.0/5,1100,Cafe,600
+Urban House,No,Yes,3.7/5,57,Casual Dining,"1,500"
+Upcoming Outlet 13,Yes,No,-,0,Delivery,300
+Urban Junction,Yes,Yes,4.5/5,662,Cafe,"1,000"
+Spice Hub Whitefield,Yes,No,3.6/5,587,Dessert Parlor,400
+Bite Spot JP Nagar,Yes,No,3.8/5,697,Delivery,300
+Little Adda Whitefield,Yes,No,4.0/5,112,Casual Dining,"2,500"
+The Spot JP Nagar,Yes,No,3.9/5,1404,Quick Bites,500
+Spice Grill,No,Yes,4.7/5,52,Casual Dining,"1,800"
+Upcoming Outlet 40,Yes,No,,0,"Pub, Bar","1,000"
+The Treats HSR,Yes,No,4.1/5,382,Delivery,600
+Urban Express,No,No,3.4/5,132,Quick Bites,250
+The Hub HSR,Yes,No,4.3/5,287,Casual Dining,"2,500"
+Street Diner Whitefield,No,No,3.8/5,585,Casual Dining,"1,000"
+The Grill JP Nagar,No,No,3.8/5,425,Quick Bites,500
+Urban Treats Jayanagar,Yes,No,3.4/5,136,Cafe,600
+Street Junction,No,No,3.9/5,1260,Casual Dining,"1,200"
+Daily Kitchen Whitefield,Yes,No,4.0/5,554,Casual Dining,"1,800"
+Urban Bistro,No,No,4.2/5,513,Dessert Parlor,400
+Golden Point Koramangala,Yes,Yes,4.6/5,468,Casual Dining,"1,800"
+Daily Express,Yes,No,3.8/5,68,Casual Dining,"2,200"
+Street Junction Jayanagar,No,No,4.5/5,39,Quick Bites,300
+Hungry Junction Jayanagar,Yes,No,3.9/5,498,Quick Bites,250
+Taste of Bistro,Yes,No,3.3/5,61,Quick Bites,400
+Little Treats BTM,Yes,Yes,3.9/5,581,Casual Dining,"1,500"
+Green Spot Whitefield,Yes,No,3.7/5,86,Quick Bites,200
+Flavors of Hub Jayanagar,Yes,No,4.0/5,125,Quick Bites,500
+Daily Kitchen Jayanagar,Yes,Yes,4.6/5,978,Casual Dining,"2,200"
+Flavors of Grill BTM,Yes,Yes,4.0/5,256,Casual Dining,"1,500"
+The Kitchen Jayanagar,Yes,No,4.0/5,651,Bakery,500
+Daily Hub BTM,Yes,No,3.5/5,743,Quick Bites,300
+Upcoming Outlet 36,Yes,No,NEW,0,"Pub, Bar",800
+Green Junction JP Nagar,Yes,No,3.9/5,352,Quick Bites,300
+Daily Diner Indiranagar,Yes,Yes,3.9/5,96,Cafe,800
+Bite Dhaba JP Nagar,Yes,No,4.5/5,564,Casual Dining,"1,200"
+The Diner BTM,Yes,No,3.9/5,315,Delivery,500
+Flavors of Junction JP Nagar,No,No,4.1/5,55,Quick Bites,500
+Urban Spot Whitefield,Yes,No,3.9/5,833,Delivery,300
+The Point BTM,Yes,No,3.9/5,154,Quick Bites,350
+Golden Express,No,No,3.9/5,437,Cafe,400
+Spice House Indiranagar,Yes,No,3.1/5,657,Quick Bites,500
+Street Kitchen,Yes,No,4.2/5,258,Casual Dining,800
+Bite Express Whitefield,Yes,No,3.9/5,12,Dessert Parlor,400
+Barbeque Nation,No,Yes,4.4/5,3800,Casual Dining,"1,600"
+Urban Kitchen Whitefield,Yes,No,4.5/5,577,Casual Dining,"1,500"
+Desi Dhaba,Yes,No,3.9/5,201,Quick Bites,500
+Bite Treats Koramangala,Yes,No,3.4/5,424,Dessert Parlor,400
+Daily Junction Jayanagar,Yes,No,3.6/5,39,Quick Bites,500
+Little Hub JP Nagar,Yes,No,3.9/5,1034,Quick Bites,500
+Green Point Indiranagar,No,No,3.7/5,144,Quick Bites,200
+Upcoming Outlet 38,No,No,-,0,Delivery,300
+Upcoming Outlet 79,No,No,-,0,Bakery,300
+Green Junction Koramangala,No,No,4.1/5,125,Quick Bites,350
+Upcoming Outlet 69,Yes,No,-,0,Delivery,800
+Spice Adda BTM,Yes,Yes,4.6/5,155,Casual Dining,"1,800"
+Street Treats Koramangala,No,No,4.1/5,490,Casual Dining,"2,500"
+Taste of Treats,Yes,No,3.9/5,190,Quick Bites,500
+Upcoming Outlet 83,Yes,No,-,0,Delivery,500
+Desi Corner HSR,No,No,3.6/5,471,Beverage Shop,350
+Urban Kitchen Whitefield,Yes,No,4.5/5,577,Casual Dining,"1,500"
+Urban Corner Whitefield,Yes,Yes,4.3/5,36,Casual Dining,800
+Street Treats Whitefield,Yes,No,3.5/5,149,Delivery,300
+Street Spot,No,No,3.5/5,354,Quick Bites,500
+Urban Corner,Yes,No,3.2/5,561,Delivery,350
+Golden Dhaba BTM,No,No,3.7/5,345,Quick Bites,350
+Spice Spot Jayanagar,No,No,3.6/5,260,Quick Bites,350
+Green Kitchen Whitefield,Yes,No,3.9/5,454,Cafe,700
+The Express Jayanagar,Yes,No,4.0/5,282,Quick Bites,600
+Street Bistro,Yes,No,3.6/5,241,Delivery,250
+Desi House JP Nagar,No,No,4.2/5,641,Cafe,400
+Urban Diner,Yes,No,4.0/5,274,Dessert Parlor,500
+Street Hub,Yes,No,4.4/5,282,Cafe,600
+Golden Junction Jayanagar,Yes,No,4.0/5,652,Delivery,350
+Upcoming Outlet 65,Yes,No,-,0,Delivery,"1,000"
+Bite Diner JP Nagar,No,No,3.5/5,592,Quick Bites,300
+Desi Hub Whitefield,Yes,No,4.1/5,162,Quick Bites,400
+Desi Bistro Indiranagar,Yes,No,3.9/5,90,Bakery,250
+Daily House Indiranagar,No,Yes,4.3/5,235,Casual Dining,"1,200"
+Little Diner BTM,No,No,3.6/5,540,Delivery,300
+Mainland China,Yes,Yes,4.3/5,2200,Casual Dining,"1,700"
+Hungry Hub HSR,Yes,Yes,4.3/5,411,Casual Dining,"1,000"
+The Hub,No,No,3.7/5,219,Beverage Shop,200
+Street Express,Yes,No,4.1/5,283,Delivery,350
+Hungry Point Koramangala,No,No,3.2/5,494,Quick Bites,400
+Green Grill Koramangala,No,No,4.2/5,466,Delivery,500
+Desi Hub Indiranagar,No,No,3.8/5,267,Quick Bites,300
+Flavors of Express Indiranagar,Yes,No,3.6/5,308,Delivery,500
+Flavors of Junction Koramangala,No,No,3.8/5,103,Quick Bites,200
+Spice Adda BTM,Yes,Yes,4.6/5,155,Casual Dining,"1,800"
+Daily Bistro Whitefield,Yes,No,3.9/5,269,Delivery,200
+Bite Diner,No,Yes,4.5/5,123,Casual Dining,"1,800"
+Urban Junction BTM,Yes,No,3.0/5,572,Quick Bites,200
+Urban Dhaba Indiranagar,Yes,Yes,4.6/5,191,Casual Dining,"1,000"
+Upcoming Outlet 81,Yes,No,-,0,Dessert Parlor,500
+The Point Whitefield,Yes,No,3.7/5,151,Quick Bites,400
+Urban Dhaba BTM,Yes,No,3.9/5,76,Quick Bites,200
+Daily Diner Whitefield,No,No,4.4/5,360,Quick Bites,200
+Upcoming Outlet 24,No,No,-,0,Quick Bites,500
+Daily House JP Nagar,Yes,Yes,4.7/5,33,Casual Dining,"1,200"
+Hungry Express Koramangala,Yes,No,3.6/5,138,Quick Bites,200
+Desi Point Indiranagar,Yes,Yes,4.9/5,126,Casual Dining,"1,200"
+Hungry Dhaba Indiranagar,Yes,No,4.2/5,12,Casual Dining,"1,200"
+Desi Spot Indiranagar,No,Yes,4.4/5,97,Casual Dining,"1,500"
+Street Treats,No,No,3.8/5,157,Delivery,400
+Bite Bistro Jayanagar,Yes,No,3.8/5,182,Quick Bites,300
+Upcoming Outlet 70,No,No,NEW,0,Dessert Parlor,300
+Hungry Adda Whitefield,No,No,4.2/5,42,Bakery,250
+Desi Dhaba Indiranagar,Yes,No,3.4/5,66,Quick Bites,500
+Upcoming Outlet 52,Yes,No,,0,Delivery,500
+Toit,Yes,No,3.3/5,251,Quick Bites,350
+Desi Hub BTM,Yes,No,4.6/5,13,Cafe,"1,000"
+Flavors of Corner JP Nagar,Yes,No,4.4/5,90,Casual Dining,"1,800"
+Royal House JP Nagar,Yes,Yes,4.0/5,1132,Casual Dining,"1,200"
+Bite Express,Yes,No,3.9/5,12,Delivery,250
+Spice Diner JP Nagar,No,No,3.8/5,666,Dessert Parlor,700
+Upcoming Outlet 22,No,No,,0,Dessert Parlor,"1,000"
+Daily Adda Jayanagar,Yes,No,3.1/5,263,Quick Bites,200
+Little Spot,Yes,No,4.2/5,117,Casual Dining,"2,500"
+Street Treats Indiranagar,Yes,No,3.6/5,204,Delivery,200
+The Corner Whitefield,Yes,No,4.0/5,484,Quick Bites,200
+Green Diner Jayanagar,Yes,No,4.9/5,248,Casual Dining,"1,800"
+Hungry Spot Jayanagar,Yes,No,3.7/5,71,Bakery,600
+Taste of Junction Koramangala,Yes,No,4.1/5,770,Quick Bites,600
+Little House BTM,No,No,2.7/5,12,Cafe,500
+Golden Grill Koramangala,Yes,No,3.6/5,544,Dessert Parlor,600
+Windmills Craftworks,No,No,4.3/5,1188,Quick Bites,300
+Street Corner,No,No,4.0/5,479,Casual Dining,"1,800"
+Taste of Hub JP Nagar,Yes,No,4.0/5,195,Quick Bites,300
+Desi House Jayanagar,Yes,No,4.7/5,571,Casual Dining,"2,200"
+The Bistro Jayanagar,Yes,No,4.6/5,3315,Delivery,600
+Urban Kitchen Koramangala,Yes,No,4.3/5,12,Beverage Shop,500
+Golden Bistro HSR,No,Yes,3.6/5,125,Casual Dining,"1,500"
+Green Dhaba,Yes,Yes,4.9/5,260,Casual Dining,"2,500"
+Royal Dhaba Koramangala,Yes,No,3.5/5,165,Quick Bites,400
+Daily Adda Indiranagar,Yes,No,3.8/5,655,Cafe,"1,000"
+Hungry Corner Whitefield,Yes,No,4.7/5,158,Delivery,250
+Flavors of Corner Whitefield,Yes,No,3.7/5,317,Bakery,200
+Desi Hub BTM,Yes,No,4.6/5,13,Cafe,"1,000"
+Flavors of Hub Koramangala,Yes,No,4.0/5,275,Quick Bites,500
+Daily Treats Koramangala,Yes,No,3.3/5,300,Quick Bites,350
+Street Adda Indiranagar,Yes,No,3.2/5,711,Bakery,400
+Daily Kitchen HSR,Yes,No,4.3/5,263,Quick Bites,400
+Royal Spot BTM,No,No,3.8/5,404,Casual Dining,"1,800"
+Taste of Dhaba JP Nagar,No,Yes,4.0/5,190,Cafe,500
+The Corner Whitefield,Yes,No,4.0/5,484,Quick Bites,200
+Royal Dhaba,Yes,No,4.1/5,253,Cafe,"1,000"
+Flavors of Adda Indiranagar,No,No,4.6/5,264,"Pub, Bar","2,200"
+Upcoming Outlet 61,No,No,NEW,0,Casual Dining,800
+Upcoming Outlet 63,No,No,NEW,0,Delivery,300
+Flavors of Diner BTM,Yes,No,4.3/5,698,Quick Bites,600
+Bite Diner Indiranagar,Yes,No,4.3/5,188,Quick Bites,350
+Little Hub HSR,Yes,No,3.9/5,630,Quick Bites,350
+Behrouz Biryani,Yes,No,4.1/5,1300,Delivery,700
+Daily Hub HSR,Yes,No,4.1/5,214,Dessert Parlor,800
+Desi Hub JP Nagar,Yes,Yes,4.2/5,307,Casual Dining,800
+Street Adda BTM,Yes,No,3.7/5,102,Quick Bites,500
+Onesta,Yes,No,4.5/5,764,Quick Bites,600
+Street Point JP Nagar,Yes,No,3.4/5,502,Quick Bites,200
+Street Hub JP Nagar,No,Yes,4.5/5,881,Casual Dining,"2,500"
+Daily Kitchen,Yes,No,4.1/5,506,Quick Bites,350
+Upcoming Outlet 32,No,No,-,0,Beverage Shop,300
+Hungry Spot,Yes,No,3.3/5,566,Quick Bites,200
+Bite Spot BTM,Yes,No,3.6/5,12,Casual Dining,800
+Green Corner Indiranagar,Yes,No,3.7/5,883,Quick Bites,350
+Taste of Point,Yes,No,3.2/5,12,Cafe,800
+The Bistro,Yes,No,4.4/5,859,Cafe,400
+Daily Bistro,Yes,No,4.0/5,198,Bakery,600
+Taste of Corner Koramangala,Yes,No,3.8/5,537,Delivery,400
+Upcoming Outlet 93,Yes,No,-,0,"Pub, Bar",300
+Upcoming Outlet 25,Yes,No,,0,Quick Bites,500
+Royal Express BTM,No,No,3.6/5,571,Bakery,350
+Golden Point JP Nagar,Yes,No,3.9/5,282,Quick Bites,600
+Royal House Whitefield,Yes,No,4.2/5,87,Quick Bites,200
+Bite Bistro BTM,Yes,No,4.9/5,1474,Casual Dining,"2,500"
+Onesta,Yes,Yes,4.3/5,3200,Casual Dining,600
+Desi House Indiranagar,Yes,No,3.7/5,182,Delivery,200
+Golden Diner Whitefield,No,No,3.4/5,437,Quick Bites,500
+Hungry Junction,Yes,No,3.9/5,204,Casual Dining,800
+Street Corner Koramangala,Yes,No,3.8/5,680,Casual Dining,"1,500"
+Street House Koramangala,Yes,No,3.6/5,848,Quick Bites,350
+Spice Junction Whitefield,Yes,No,4.5/5,333,Quick Bites,500
+Little Bistro JP Nagar,Yes,No,4.2/5,217,Casual Dining,"2,500"
+Royal Dhaba HSR,Yes,No,3.8/5,182,Dessert Parlor,800
+Green Adda,No,No,3.5/5,154,Quick Bites,200
+Golden Corner Indiranagar,Yes,Yes,4.1/5,528,Casual Dining,"1,000"
+Daily Kitchen HSR,Yes,No,4.3/5,263,Quick Bites,400
+Royal House HSR,Yes,Yes,4.8/5,438,Casual Dining,"2,500"
+Royal Diner HSR,Yes,No,4.1/5,174,Quick Bites,400
+Spice House BTM,Yes,No,4.0/5,60,Quick Bites,600
+Urban Express HSR,No,Yes,4.3/5,371,Casual Dining,800
+Golden Junction Koramangala,No,No,4.9/5,188,Cafe,"1,000"
+Desi Express BTM,No,No,4.0/5,667,Cafe,700
+Urban Diner Koramangala,Yes,Yes,4.3/5,47,"Pub, Bar",800
+Golden Corner Indiranagar,Yes,Yes,4.1/5,528,Casual Dining,"1,000"
+Desi Hub Indiranagar,No,No,3.8/5,267,Quick Bites,300
+Royal Junction Whitefield,Yes,No,3.6/5,222,Quick Bites,300
+Royal Grill Indiranagar,No,No,3.9/5,12,Quick Bites,600
+Daily Diner BTM,No,No,3.5/5,238,Delivery,200
+The House Koramangala,Yes,No,3.0/5,101,Quick Bites,350
+Street Kitchen Whitefield,Yes,No,4.0/5,570,Quick Bites,600
+Desi House,Yes,Yes,3.9/5,205,Casual Dining,800
+Street Bistro Jayanagar,Yes,Yes,4.1/5,426,Casual Dining,"2,200"
+Daily Kitchen BTM,No,No,4.2/5,360,Quick Bites,300
+Little Point Jayanagar,No,No,4.2/5,419,Quick Bites,350
+Desi Express,Yes,No,3.9/5,127,Delivery,500
+Bite House BTM,Yes,Yes,4.3/5,1861,"Pub, Bar","2,500"
+Desi Adda,No,No,4.0/5,829,"Pub, Bar","2,500"
+The Diner Indiranagar,Yes,No,3.6/5,13,Quick Bites,200
+Spice Spot Whitefield,Yes,Yes,4.0/5,853,Cafe,800
+Little House Koramangala,Yes,Yes,4.5/5,542,Casual Dining,800
+Urban Grill Koramangala,Yes,No,4.1/5,1574,Casual Dining,"1,000"
+Upcoming Outlet 71,No,No,-,0,Delivery,800
+Little Diner JP Nagar,No,No,4.0/5,105,Dessert Parlor,600
+Spice Hub Jayanagar,Yes,No,4.2/5,577,Bakery,250
+Taste of Kitchen BTM,Yes,No,2.9/5,433,Quick Bites,350
+Little Corner Koramangala,Yes,No,3.9/5,98,Bakery,600
+Golden Grill HSR,No,No,3.5/5,158,Casual Dining,"1,000"
+Green Corner Jayanagar,No,No,3.9/5,1420,Cafe,700
+The Junction,No,Yes,4.4/5,757,"Pub, Bar","1,200"
+Upcoming Outlet 5,Yes,No,-,0,Cafe,300
+Urban Grill,Yes,Yes,3.9/5,193,Casual Dining,"1,000"
+Spice Grill Indiranagar,Yes,No,4.0/5,120,Delivery,350
+The Spot,Yes,No,4.0/5,763,Cafe,"1,000"
+Green Spot,Yes,No,3.6/5,373,Quick Bites,400
+Upcoming Outlet 17,Yes,No,NEW,0,"Pub, Bar",500
+Flavors of Diner,Yes,No,4.4/5,1616,Quick Bites,500
+Golden Bistro BTM,No,Yes,4.2/5,213,"Pub, Bar","1,800"
+Leon's Burgers & Wings,No,No,3.1/5,239,Delivery,500
+Spice Junction,Yes,No,4.1/5,33,Casual Dining,"2,500"
+The Dhaba Whitefield,Yes,No,3.8/5,342,Delivery,250
+The Diner,No,No,3.7/5,604,Quick Bites,200
+Upcoming Outlet 42,No,No,-,0,Quick Bites,"1,000"
+Taste of Bistro Koramangala,No,Yes,3.9/5,1250,Cafe,700
+Hungry Grill HSR,No,No,4.0/5,233,Quick Bites,200
+Taste of Express,Yes,No,4.0/5,106,Quick Bites,200
+Daily Adda,Yes,No,4.1/5,623,Quick Bites,250
+Hungry Diner,Yes,No,3.4/5,53,Quick Bites,250
+Street Junction JP Nagar,No,Yes,4.7/5,151,Casual Dining,"2,200"
+Flavors of Adda BTM,No,No,3.1/5,14,Delivery,600
+Smally's Resto Cafe,Yes,No,4.0/5,1100,Cafe,600
+Hungry Diner Jayanagar,Yes,No,4.2/5,275,Cafe,700
+The Spot Indiranagar,Yes,No,4.2/5,115,Delivery,350
+Daily Kitchen JP Nagar,Yes,No,4.1/5,611,Cafe,700
+Upcoming Outlet 9,No,No,NEW,0,Casual Dining,500
+The House Indiranagar,No,Yes,4.5/5,21,Cafe,400
+Upcoming Outlet 58,No,No,NEW,0,Quick Bites,300
+Green Hub,Yes,Yes,4.2/5,822,Cafe,500
+Spice Hub BTM,No,No,3.4/5,101,Casual Dining,"2,200"
+Urban Hub,Yes,No,4.0/5,33,Quick Bites,350
+Upcoming Outlet 88,No,No,NEW,0,Quick Bites,300
+Royal Point HSR,No,No,3.5/5,120,Quick Bites,250
+Green Express Whitefield,No,No,3.9/5,991,Quick Bites,300
+Upcoming Outlet 60,Yes,No,NEW,0,Dessert Parlor,"1,000"
+Domino's Pizza,Yes,No,4.0/5,2600,Delivery,500
+Bite Diner HSR,No,No,3.3/5,223,Quick Bites,300
+Urban Corner Jayanagar,Yes,No,3.3/5,129,Quick Bites,250
+Spice Spot JP Nagar,Yes,No,4.9/5,12,Casual Dining,"2,200"
+Little Bistro,Yes,No,4.1/5,83,Casual Dining,800
+Green Treats JP Nagar,Yes,No,4.3/5,695,Quick Bites,350
+Spice Bistro,Yes,No,3.8/5,83,Beverage Shop,400
+Little Diner,Yes,No,4.1/5,289,Quick Bites,300
+The Kitchen,No,No,3.5/5,230,Quick Bites,400
+Spice Junction Jayanagar,Yes,No,4.7/5,531,Quick Bites,500
+Upcoming Outlet 2,No,No,-,0,Beverage Shop,500
+Little Grill Indiranagar,No,No,4.2/5,887,Quick Bites,350
+Golden Hub Jayanagar,Yes,No,3.5/5,421,Cafe,400
+Hungry Grill BTM,No,No,4.0/5,126,Dessert Parlor,600
+Third Wave Coffee,Yes,No,4.3/5,1400,Cafe,500
+Golden Junction Jayanagar,Yes,No,4.0/5,652,Delivery,350
+Spice Adda,Yes,No,3.6/5,447,Quick Bites,300
+The Diner Jayanagar,Yes,No,3.5/5,375,Delivery,200
+Desi Adda JP Nagar,Yes,No,3.8/5,381,Delivery,350
+Golden Point JP Nagar,Yes,No,3.9/5,282,Quick Bites,600
+Flavors of Corner Jayanagar,Yes,No,4.5/5,493,Dessert Parlor,700
+Spice Bistro BTM,Yes,No,3.6/5,350,Quick Bites,250
+Upcoming Outlet 8,Yes,No,NEW,0,Dessert Parlor,800
+The Hub HSR,Yes,No,4.3/5,287,Casual Dining,"2,500"
+Bite Adda Whitefield,Yes,No,4.1/5,674,Quick Bites,400
+Hungry Spot BTM,No,Yes,3.8/5,82,Casual Dining,"1,500"
+Empire Restaurant,No,Yes,4.5/5,535,Casual Dining,"1,800"
+Little Express Jayanagar,Yes,No,3.6/5,598,Quick Bites,350
+Smoor,Yes,No,4.2/5,950,Dessert Parlor,800
+Desi Point,Yes,No,4.2/5,395,Casual Dining,"1,000"
+Upcoming Outlet 49,Yes,No,,0,Delivery,800
+Street House Indiranagar,No,No,3.1/5,266,Casual Dining,"1,200"
+Golden Express Koramangala,No,No,3.3/5,1231,Quick Bites,250
+Flavors of House,Yes,No,4.3/5,434,Casual Dining,800
+Desi Point BTM,Yes,No,3.9/5,331,Quick Bites,300
+Flavors of Diner HSR,Yes,No,4.2/5,864,Dessert Parlor,700
+Desi Adda HSR,No,No,3.4/5,139,Delivery,600
+Bite Junction,Yes,Yes,4.9/5,936,"Pub, Bar","1,200"
+The Treats Indiranagar,Yes,No,3.5/5,208,Quick Bites,500
+Street Spot Whitefield,No,No,4.0/5,1098,Cafe,800
+Green Hub JP Nagar,Yes,Yes,4.0/5,901,Dessert Parlor,400
+The Express,Yes,No,3.5/5,411,Casual Dining,800
+Little Point BTM,Yes,No,3.2/5,159,Cafe,500
+Daily House Whitefield,Yes,No,4.2/5,143,Quick Bites,600
+Desi Treats Jayanagar,Yes,No,3.7/5,1050,Quick Bites,500
+Green Kitchen,Yes,No,3.9/5,99,Casual Dining,"1,800"
+Spice Express JP Nagar,Yes,No,3.1/5,230,Quick Bites,350
+Mainland China,Yes,Yes,4.3/5,150,Casual Dining,800
+Upcoming Outlet 64,Yes,No,-,0,Beverage Shop,300
+Bite Hub Koramangala,Yes,Yes,4.3/5,480,Casual Dining,"2,200"
+Glen's Bakehouse,Yes,No,4.3/5,311,Casual Dining,"2,500"
+Green Adda Koramangala,Yes,No,3.8/5,76,Cafe,500
+Urban Adda Indiranagar,No,No,3.9/5,760,Quick Bites,250
+Desi Diner,Yes,No,4.3/5,71,Quick Bites,600
+Urban Diner Whitefield,Yes,No,4.3/5,513,Quick Bites,600
+Flavors of Diner,Yes,No,4.4/5,1616,Quick Bites,500
+Daily Hub Whitefield,Yes,No,3.6/5,892,Quick Bites,400
+Flavors of Junction,Yes,No,4.6/5,78,Delivery,300
+Taste of Corner Whitefield,Yes,No,3.7/5,365,Cafe,500
+Flavors of Dhaba Koramangala,No,No,3.7/5,154,Cafe,"1,000"
+Desi Grill HSR,Yes,No,4.0/5,211,Casual Dining,"1,800"
+McDonald's,Yes,No,3.9/5,2100,Quick Bites,400
+Royal Spot Jayanagar,No,Yes,3.8/5,330,Casual Dining,"1,200"
+Street Dhaba Koramangala,Yes,Yes,4.4/5,832,Casual Dining,"2,500"
+Royal Spot Indiranagar,No,No,4.3/5,563,Quick Bites,600
+Desi Kitchen BTM,Yes,No,3.9/5,1154,Delivery,500
+Upcoming Outlet 91,No,No,NEW,0,Bakery,500
+Daily Hub Whitefield,Yes,No,3.6/5,892,Quick Bites,400
+Flavors of Dhaba,Yes,No,4.2/5,537,Casual Dining,"1,800"
+Golden Dhaba,No,No,3.6/5,680,Cafe,500
+Spice Diner JP Nagar,No,No,3.8/5,666,Dessert Parlor,700
+Street Grill,Yes,No,3.1/5,501,Beverage Shop,200
+Daily Junction BTM,Yes,Yes,3.6/5,749,Dessert Parlor,400
+Royal Adda,Yes,No,4.2/5,379,Cafe,"1,000"
+Golden Bistro BTM,No,Yes,4.2/5,213,"Pub, Bar","1,800"
+Spice Express BTM,Yes,No,3.7/5,1110,Quick Bites,500
+Upcoming Outlet 67,Yes,No,NEW,0,Beverage Shop,500
+Leon's Burgers & Wings,Yes,No,4.3/5,1600,Quick Bites,500
+Nagarjuna,Yes,No,4.1/5,609,Cafe,"1,000"
+Little Adda HSR,Yes,No,4.2/5,303,Quick Bites,400
+Bite Point JP Nagar,Yes,No,3.7/5,533,"Pub, Bar","2,200"
+Daily Express JP Nagar,No,No,4.2/5,944,Delivery,500
+Windmills Craftworks,No,No,4.3/5,1188,Quick Bites,300
+Upcoming Outlet 86,No,No,NEW,0,Cafe,"1,000"
+Taste of Hub,Yes,Yes,3.9/5,154,Casual Dining,800
+Leon's Burgers & Wings,Yes,No,4.3/5,1600,Quick Bites,500
+Hungry Kitchen Koramangala,No,No,3.6/5,234,Quick Bites,300
+Daily Grill Whitefield,Yes,No,4.0/5,233,Quick Bites,400
+Upcoming Outlet 34,No,No,,0,Quick Bites,800
+Upcoming Outlet 27,No,No,NEW,0,Casual Dining,"1,000"
+Street Hub BTM,Yes,No,3.9/5,316,Delivery,350
+Desi Diner BTM,Yes,Yes,4.9/5,1010,Cafe,800
+Hungry Adda JP Nagar,Yes,No,4.6/5,102,Cafe,400
+Desi Bistro Whitefield,Yes,No,4.5/5,193,Casual Dining,"2,500"
+Daily Kitchen,Yes,No,4.1/5,506,Quick Bites,350
+Taste of Point Indiranagar,Yes,No,3.9/5,771,Quick Bites,400
+Royal Dhaba Whitefield,Yes,No,3.8/5,269,Cafe,600
+Taste of Diner JP Nagar,No,No,4.2/5,13,Delivery,350
+Upcoming Outlet 6,Yes,No,NEW,0,Casual Dining,500
+Flavors of Kitchen HSR,Yes,No,3.8/5,192,Quick Bites,600
+Daily Grill,No,Yes,4.9/5,358,Casual Dining,"1,800"
+Green Bistro BTM,Yes,Yes,4.1/5,1427,Casual Dining,800
+Green House Indiranagar,Yes,No,3.8/5,196,Bakery,600
+Bite Point BTM,Yes,No,3.7/5,272,Cafe,400
+Royal Junction JP Nagar,Yes,No,4.4/5,479,Cafe,800
+Spice Grill JP Nagar,Yes,No,3.9/5,184,Delivery,300
+Spice House,Yes,No,3.9/5,64,Quick Bites,400
+Little Diner JP Nagar,No,No,4.0/5,105,Dessert Parlor,600
+Flavors of Dhaba,Yes,No,4.2/5,537,Casual Dining,"1,800"
+Desi Junction,Yes,Yes,4.2/5,1623,Dessert Parlor,600
+Desi Point HSR,No,No,3.9/5,636,Cafe,"1,000"
+Street Hub JP Nagar,No,Yes,4.5/5,881,Casual Dining,"2,500"
+The Express Indiranagar,Yes,No,3.9/5,379,Quick Bites,200
+Little Dhaba,Yes,No,3.3/5,101,Quick Bites,400
+Spice Spot,No,No,3.7/5,23,Casual Dining,800
+Golden Treats Koramangala,Yes,Yes,3.4/5,35,"Pub, Bar","1,500"
+Street Express Jayanagar,Yes,No,4.0/5,47,Delivery,400
+Taste of Adda BTM,Yes,No,4.1/5,639,Quick Bites,250
+Golden Junction Koramangala,No,No,4.9/5,188,Cafe,"1,000"
+Toit,No,Yes,4.6/5,4900,"Pub, Bar","1,600"
+Daily Junction Whitefield,No,Yes,4.3/5,1177,Casual Dining,"1,800"
+Taste of Dhaba Indiranagar,Yes,Yes,4.8/5,1065,Casual Dining,"1,200"
+Upcoming Outlet 16,No,No,NEW,0,"Pub, Bar",800
+Domino's Pizza,Yes,No,3.6/5,105,"Pub, Bar",800
+Hungry Adda Indiranagar,No,No,4.9/5,310,Casual Dining,"1,200"
+Upcoming Outlet 78,Yes,No,-,0,Casual Dining,300
+Royal Dhaba,Yes,No,4.1/5,253,Cafe,"1,000"
+Urban Diner HSR,Yes,No,3.6/5,47,Quick Bites,350
+Little Grill HSR,Yes,No,3.8/5,12,Delivery,400
+Spice Adda JP Nagar,No,No,4.0/5,123,Beverage Shop,500
+Corner House Ice Cream,No,No,4.6/5,2400,Dessert Parlor,300
+Desi Dhaba Koramangala,Yes,Yes,4.1/5,27,Dessert Parlor,"1,000"
+Taste of Point JP Nagar,Yes,No,4.5/5,743,Delivery,200
+Golden Bistro Whitefield,Yes,No,4.6/5,1184,Beverage Shop,200
+Desi Dhaba BTM,No,No,4.3/5,154,Cafe,"1,000"
+Green Spot Indiranagar,Yes,No,3.8/5,21,Quick Bites,350
+Bite Adda BTM,No,No,4.2/5,543,Casual Dining,"1,800"
+Upcoming Outlet 94,Yes,No,NEW,0,Beverage Shop,300
+KFC,No,No,3.7/5,686,Quick Bites,200
+Hungry Grill,Yes,Yes,4.0/5,539,Casual Dining,"1,500"
+Upcoming Outlet 26,Yes,No,NEW,0,Bakery,800
+Royal Junction HSR,Yes,No,3.6/5,217,Quick Bites,500
+Upcoming Outlet 72,Yes,No,NEW,0,Cafe,"1,000"
+Upcoming Outlet 28,No,No,-,0,Cafe,800
+Desi Hub Indiranagar,No,No,3.8/5,267,Quick Bites,300
+Bite House HSR,Yes,No,4.0/5,31,Quick Bites,200
+Desi Grill BTM,Yes,Yes,4.3/5,333,"Pub, Bar","1,000"
+Street Adda,No,No,3.6/5,70,Quick Bites,250
+Street Hub Koramangala,No,Yes,4.0/5,131,Casual Dining,"1,500"
+Urban Hub Indiranagar,Yes,No,3.4/5,207,Cafe,400
+Bite Hub,Yes,No,3.8/5,34,Delivery,400
+Golden Hub,Yes,Yes,4.9/5,212,Casual Dining,"2,200"
+Taste of Corner Jayanagar,Yes,No,3.7/5,206,Delivery,300
+Taste of Junction BTM,No,Yes,4.4/5,245,Casual Dining,"1,500"
+Flavors of Bistro Koramangala,Yes,No,3.3/5,14,Quick Bites,400
+Upcoming Outlet 15,Yes,No,-,0,Delivery,500
+Street Diner HSR,No,No,4.5/5,59,Casual Dining,"1,500"
+Desi Diner BTM,Yes,Yes,4.9/5,1010,Cafe,800
+Smally's Resto Cafe,No,Yes,4.5/5,309,Casual Dining,"2,500"
+Golden Spot Indiranagar,Yes,Yes,3.7/5,635,Cafe,600
+Desi Kitchen,Yes,No,3.6/5,12,Cafe,600
+Spice Dhaba BTM,Yes,No,3.4/5,183,Quick Bites,250
+Hungry Diner HSR,Yes,No,3.9/5,212,Quick Bites,300
+Royal Point JP Nagar,No,No,3.6/5,100,Casual Dining,"1,200"
+Daily Junction JP Nagar,Yes,Yes,4.0/5,694,Casual Dining,"1,500"
+Upcoming Outlet 98,Yes,No,,0,"Pub, Bar",300
+Upcoming Outlet 46,No,No,NEW,0,Delivery,800
+Flavors of Adda JP Nagar,Yes,Yes,4.4/5,72,Casual Dining,"1,200"
+Golden Point,Yes,No,3.7/5,623,Delivery,400
+Green Express Jayanagar,Yes,No,3.7/5,534,Dessert Parlor,800
+Bite Corner Jayanagar,Yes,No,3.9/5,308,Quick Bites,400
+Spice Dhaba,No,No,3.6/5,306,Quick Bites,300
+Hungry Corner HSR,Yes,No,3.9/5,667,Quick Bites,600
+Golden Diner HSR,Yes,No,3.8/5,393,Cafe,500
+Little Grill BTM,Yes,No,3.5/5,12,Cafe,800
+Golden Adda Koramangala,Yes,Yes,4.8/5,32,"Pub, Bar","1,500"
+Little Express BTM,Yes,No,4.2/5,52,Cafe,800
+Street House Whitefield,No,Yes,4.6/5,250,Casual Dining,"1,800"
+Taste of Junction HSR,No,No,3.5/5,78,Casual Dining,800
+Spice Corner JP Nagar,Yes,No,3.2/5,112,Quick Bites,300
+Urban Spot Jayanagar,No,No,4.0/5,507,Dessert Parlor,600
+Green Dhaba BTM,Yes,No,3.7/5,125,Quick Bites,600
+Hungry Point HSR,Yes,No,4.0/5,420,Cafe,"1,000"
+The Diner Indiranagar,Yes,No,3.6/5,13,Quick Bites,200
+Bite Adda Koramangala,Yes,No,4.4/5,81,Casual Dining,"2,500"
+The Treats Jayanagar,No,No,4.2/5,629,Quick Bites,200
+Hungry House JP Nagar,No,No,3.8/5,991,Quick Bites,300
+Taste of House,Yes,No,4.2/5,260,Quick Bites,200
+Royal Diner,No,No,3.7/5,116,Quick Bites,400
+Hungry Diner Jayanagar,Yes,No,4.2/5,275,Cafe,700
+Upcoming Outlet 48,No,No,NEW,0,"Pub, Bar",800
+Street Diner,Yes,No,3.6/5,64,Delivery,600
+Hungry Dhaba Jayanagar,Yes,Yes,4.8/5,268,Casual Dining,"1,200"
+Taste of Corner BTM,Yes,No,4.3/5,18,Quick Bites,400
+The Hub HSR,Yes,No,4.3/5,287,Casual Dining,"2,500"
+Hungry House HSR,No,Yes,4.5/5,118,Casual Dining,"2,200"
+Street Grill Whitefield,No,No,3.8/5,267,Dessert Parlor,600
+Taste of Adda,No,Yes,4.6/5,474,Casual Dining,"2,200"
+Royal Corner HSR,No,No,4.9/5,1383,Casual Dining,"1,000"
+Royal Diner BTM,Yes,Yes,4.4/5,502,Dessert Parlor,600
+Taste of Junction Indiranagar,No,Yes,3.9/5,363,Cafe,600
+Green Spot JP Nagar,Yes,No,3.9/5,238,Casual Dining,"2,200"
+Truffles,Yes,No,4.7/5,4800,Cafe,900
+Desi Bistro,Yes,No,3.4/5,729,Casual Dining,800
+Upcoming Outlet 11,No,No,,0,"Pub, Bar",300
+Upcoming Outlet 87,Yes,No,-,0,Cafe,500
+Street Treats Whitefield,Yes,No,3.5/5,149,Delivery,300
+Royal Kitchen,No,No,4.0/5,176,Dessert Parlor,500
+Green Diner,Yes,No,4.1/5,353,Delivery,300
+Street Spot,No,No,3.5/5,354,Quick Bites,500
+Street Adda BTM,Yes,No,3.7/5,102,Quick Bites,500
+Green Adda Jayanagar,Yes,No,3.4/5,391,Delivery,200
+Daily Treats,Yes,No,4.3/5,54,Quick Bites,400
+Flavors of Spot,Yes,Yes,4.5/5,805,Casual Dining,"1,500"
+Daily Diner JP Nagar,No,No,3.1/5,362,Quick Bites,500
+Spice Point,Yes,No,3.9/5,378,Quick Bites,600
+Upcoming Outlet 80,No,No,NEW,0,"Pub, Bar",800
+Meghana Foods,No,No,4.2/5,158,Dessert Parlor,600
+Little Treats JP Nagar,Yes,No,4.5/5,112,Quick Bites,300
+Flavors of House Koramangala,No,No,4.0/5,305,Casual Dining,"1,500"
+Green Kitchen HSR,Yes,No,4.3/5,83,Quick Bites,200
+Daily Spot Jayanagar,No,No,4.0/5,117,"Pub, Bar","1,200"
+Bite Diner Whitefield,Yes,No,3.7/5,184,Casual Dining,800
+Hungry Express,Yes,No,3.6/5,293,Quick Bites,350
+Flavors of Junction Koramangala,No,No,3.8/5,103,Quick Bites,200
+Hungry Adda HSR,Yes,Yes,3.5/5,237,Casual Dining,"1,500"
+Flavors of Kitchen Whitefield,Yes,No,4.2/5,414,Quick Bites,350
+The Diner Indiranagar,Yes,No,3.6/5,13,Quick Bites,200
+Onesta,Yes,No,4.5/5,764,Quick Bites,600
+Urban Dhaba,Yes,No,3.5/5,168,Delivery,300
+Upcoming Outlet 66,No,No,-,0,Quick Bites,800
+Golden Point BTM,Yes,No,4.3/5,321,Casual Dining,"2,500"
+The Bistro,Yes,No,4.4/5,859,Cafe,400
+Urban Junction Indiranagar,Yes,No,3.4/5,334,Delivery,300
+The Corner,Yes,No,4.0/5,1078,Casual Dining,"1,000"
+Spice Point Indiranagar,Yes,No,4.1/5,240,Delivery,400
+Green Bistro HSR,Yes,No,3.7/5,775,Quick Bites,500
+Bite Dhaba Jayanagar,Yes,No,4.5/5,12,Casual Dining,800
+Urban Point,Yes,No,3.9/5,50,Quick Bites,200
+Street Kitchen Koramangala,No,No,4.0/5,122,Casual Dining,"1,500"
+Taste of Junction Koramangala,Yes,No,4.1/5,770,Quick Bites,600
+Green House BTM,Yes,No,3.8/5,702,Casual Dining,"1,000"
+Little Treats,No,No,4.0/5,29,Quick Bites,300
+Bite Dhaba,No,No,3.8/5,145,Quick Bites,400
+Flavors of Adda,Yes,No,4.2/5,540,Delivery,350
+Desi Diner Indiranagar,No,Yes,4.2/5,563,Casual Dining,"1,200"
+Green Bistro Whitefield,Yes,Yes,4.8/5,89,Casual Dining,"2,500"
+Golden Dhaba Indiranagar,No,Yes,4.8/5,439,Casual Dining,"2,200"
+Bite Express,Yes,No,3.9/5,12,Delivery,250
+Upcoming Outlet 55,Yes,No,NEW,0,Dessert Parlor,"1,000"
+Hungry Bistro JP Nagar,No,Yes,4.9/5,84,Casual Dining,"1,500"
+Spice Diner,Yes,No,4.3/5,726,Casual Dining,800
+Desi Spot,Yes,No,4.7/5,420,Casual Dining,"2,500"
+Spice Dhaba Whitefield,Yes,Yes,4.4/5,1159,Cafe,"1,000"
+Golden Adda,Yes,No,3.6/5,99,Dessert Parlor,400
+Corner House Ice Cream,No,No,4.6/5,2400,Dessert Parlor,300
+Spice Point JP Nagar,Yes,No,4.0/5,329,Quick Bites,600
+Desi Dhaba Jayanagar,Yes,No,3.7/5,338,Cafe,500
+Upcoming Outlet 7,No,No,-,0,Quick Bites,"1,000"
+Little House,No,No,3.6/5,1059,Dessert Parlor,700
+Urban Adda,Yes,Yes,4.7/5,816,Casual Dining,"2,200"
+Green Spot BTM,Yes,No,4.3/5,139,"Pub, Bar","2,200"
+Upcoming Outlet 10,No,No,NEW,0,Casual Dining,300
+Daily House HSR,Yes,No,4.6/5,786,Casual Dining,"1,800"
+Bite Express HSR,No,No,4.6/5,320,Cafe,"1,000"
+Flavors of Corner,Yes,No,4.2/5,73,Quick Bites,500
+Green Hub BTM,No,Yes,3.8/5,588,Casual Dining,"1,000"
+Desi Corner Jayanagar,Yes,No,4.0/5,1483,Quick Bites,400
+Bite Grill Koramangala,Yes,Yes,4.6/5,266,Casual Dining,"2,200"
+Royal Adda BTM,Yes,No,3.8/5,649,Bakery,250
+Hungry House,Yes,No,3.8/5,144,Casual Dining,"1,800"
+Green Kitchen BTM,Yes,No,4.1/5,298,Cafe,700
+Daily Dhaba Jayanagar,Yes,Yes,4.5/5,100,Casual Dining,800
+Urban Adda BTM,No,No,3.9/5,466,Quick Bites,300
+Desi Treats Indiranagar,No,Yes,4.5/5,79,Casual Dining,"2,200"
+Upcoming Outlet 82,No,No,-,0,Cafe,300
+Urban Express BTM,Yes,No,4.2/5,188,Cafe,500
+Smally's Resto Cafe,No,Yes,4.5/5,309,Casual Dining,"2,500"
+Urban Dhaba JP Nagar,Yes,Yes,4.5/5,489,Casual Dining,"1,800"
+Little Adda BTM,Yes,No,4.6/5,54,Quick Bites,300
+Green Treats,No,Yes,4.5/5,132,Casual Dining,"2,500"
+Flavors of Treats HSR,No,No,3.8/5,2026,Quick Bites,600
+Daily Dhaba JP Nagar,Yes,No,4.2/5,63,Cafe,700
+Desi Treats,No,No,4.0/5,72,Beverage Shop,500
+Upcoming Outlet 54,Yes,No,NEW,0,Dessert Parlor,800
+Upcoming Outlet 44,No,No,NEW,0,Cafe,500
+Taste of Spot,Yes,No,3.6/5,518,Quick Bites,300
+Little Express Jayanagar,Yes,No,3.6/5,598,Quick Bites,350
+Little Kitchen,No,No,3.7/5,892,Quick Bites,250
+Daily Point BTM,Yes,No,4.0/5,112,Delivery,200
+Taste of Corner,No,No,3.7/5,182,Quick Bites,250
+Street Corner Whitefield,Yes,Yes,4.3/5,1989,Casual Dining,"1,000"
+The Treats HSR,Yes,No,4.1/5,382,Delivery,600
+Bite House,Yes,No,3.3/5,77,Quick Bites,250
+Flavors of House JP Nagar,No,No,3.1/5,361,Quick Bites,300
+Hungry Dhaba HSR,Yes,No,3.6/5,754,Quick Bites,200
+Bite Hub HSR,Yes,No,4.4/5,291,Casual Dining,800
+Bite Corner Indiranagar,Yes,No,4.1/5,784,Quick Bites,600
+Spice Adda Jayanagar,Yes,No,4.2/5,557,Cafe,800
+Little Diner,Yes,No,4.1/5,289,Quick Bites,300
+Spice Spot Koramangala,Yes,No,3.8/5,164,Cafe,700
+Urban Bistro BTM,No,Yes,4.3/5,642,Casual Dining,"1,000"
+Royal Dhaba Indiranagar,Yes,No,4.1/5,263,Bakery,500
+The House,Yes,No,3.5/5,74,Quick Bites,600
+Royal Corner,Yes,Yes,4.7/5,1326,Cafe,600
+Street Express Indiranagar,No,No,3.5/5,873,Quick Bites,250
+Green Point,Yes,No,3.8/5,674,Quick Bites,500
+Daily Kitchen Whitefield,Yes,No,4.0/5,554,Casual Dining,"1,800"
+The House,Yes,No,3.5/5,74,Quick Bites,600
+Street Treats JP Nagar,Yes,No,3.6/5,442,Quick Bites,300
+Bite Spot BTM,Yes,No,3.6/5,12,Casual Dining,800
+Bite Dhaba Whitefield,Yes,No,3.8/5,73,Dessert Parlor,800
+Spice Express,Yes,No,4.4/5,539,Casual Dining,"2,200"
+Little Kitchen BTM,Yes,No,3.6/5,504,Quick Bites,400
+Daily Dhaba Indiranagar,Yes,No,3.7/5,89,Quick Bites,400
+Green Junction,Yes,No,4.3/5,235,Quick Bites,250
+Nagarjuna,Yes,Yes,4.2/5,2700,Casual Dining,800
+Taste of House JP Nagar,No,No,3.5/5,163,Quick Bites,400
+Hungry Treats,No,Yes,3.9/5,173,Casual Dining,"1,200"
+Hungry Point Whitefield,No,No,3.8/5,495,Casual Dining,"1,500"
+Desi Junction Whitefield,Yes,No,4.1/5,1086,Quick Bites,400
+The Bistro HSR,Yes,No,3.7/5,609,Quick Bites,400
+The Corner Jayanagar,Yes,No,4.0/5,377,Quick Bites,200
+Green Corner BTM,No,No,3.1/5,897,Cafe,400
+Flavors of Bistro,Yes,No,4.1/5,358,Dessert Parlor,"1,000"
+Street House HSR,Yes,No,3.9/5,601,Delivery,250
+Golden Bistro Whitefield,Yes,No,4.6/5,1184,Beverage Shop,200
+The House Whitefield,Yes,No,4.0/5,43,Delivery,400
+Taste of Dhaba,Yes,No,4.1/5,117,Quick Bites,250
+The House JP Nagar,Yes,No,3.4/5,542,Cafe,400
+The Point Indiranagar,Yes,No,3.4/5,226,Quick Bites,250
+Daily Bistro BTM,Yes,No,3.6/5,569,Delivery,300
+Golden Spot,No,No,3.9/5,2024,Quick Bites,600
+Royal Hub HSR,No,No,3.9/5,364,Quick Bites,600
+Golden Grill Whitefield,Yes,No,3.7/5,210,Quick Bites,350
+Daily Dhaba BTM,Yes,No,3.8/5,362,Quick Bites,400
+Spice Bistro Koramangala,Yes,No,3.5/5,80,Quick Bites,350
+Golden Diner JP Nagar,Yes,Yes,4.2/5,223,Casual Dining,"1,000"
+Golden House,Yes,No,3.9/5,13,Cafe,800
+Urban Dhaba Jayanagar,Yes,No,4.0/5,886,Quick Bites,400
+Golden Kitchen JP Nagar,No,No,3.6/5,393,Delivery,500
+The Treats Jayanagar,No,No,4.2/5,629,Quick Bites,200
+Daily Treats JP Nagar,No,No,3.8/5,547,Casual Dining,800
+Urban Treats JP Nagar,Yes,No,3.7/5,96,Quick Bites,300
+Bite Dhaba Koramangala,Yes,Yes,4.0/5,273,Casual Dining,800
+Chai Point,Yes,No,3.9/5,1100,Beverage Shop,250
+Taste of Corner JP Nagar,No,No,2.8/5,83,Delivery,200
+The Spot Whitefield,Yes,Yes,4.1/5,1139,Casual Dining,"1,000"
+Green Grill Whitefield,No,Yes,3.8/5,408,Casual Dining,800
+Royal Express Koramangala,Yes,No,2.9/5,1426,Quick Bites,250
+Little Kitchen Whitefield,Yes,Yes,4.6/5,352,Casual Dining,"1,800"
+The Adda BTM,Yes,No,4.0/5,74,Quick Bites,250
+Little Express,Yes,No,3.9/5,737,Bakery,400
+Bite Bistro,Yes,No,4.6/5,444,Cafe,400
+Spice Junction HSR,Yes,No,4.1/5,305,"Pub, Bar","2,500"
+Daily House Jayanagar,Yes,No,3.9/5,907,Quick Bites,300
+Royal Junction,Yes,Yes,4.2/5,56,Cafe,800
+Flavors of Diner Koramangala,Yes,No,3.7/5,357,Quick Bites,500
+Upcoming Outlet 68,No,No,,0,Bakery,800
+Green Junction,Yes,No,4.3/5,235,Quick Bites,250
+Spice Kitchen,Yes,No,3.8/5,167,Quick Bites,250
+Desi Treats Indiranagar,No,Yes,4.5/5,79,Casual Dining,"2,200"
+Desi Point JP Nagar,No,No,4.6/5,420,Dessert Parlor,"1,000"
+Green Grill Indiranagar,Yes,No,3.7/5,596,Cafe,400
+Hungry Junction Koramangala,Yes,Yes,4.0/5,259,Cafe,600
+Upcoming Outlet 97,Yes,No,,0,Dessert Parlor,"1,000"
+Flavors of Dhaba BTM,Yes,No,3.6/5,257,Beverage Shop,250
+Desi Corner Koramangala,Yes,No,3.9/5,30,Quick Bites,600
+Royal Treats Whitefield,Yes,No,4.5/5,175,Casual Dining,"1,200"
+The Grill,Yes,No,3.8/5,622,Quick Bites,350
+Little Point JP Nagar,Yes,No,3.9/5,137,Quick Bites,350
+The Corner Jayanagar,Yes,No,4.0/5,377,Quick Bites,200
+Street Spot Jayanagar,No,No,3.0/5,470,Quick Bites,300
+Upcoming Outlet 77,No,No,-,0,Cafe,500
+Urban Point Koramangala,No,No,4.4/5,921,Delivery,300
+Street Junction JP Nagar,No,Yes,4.7/5,151,Casual Dining,"2,200"
+Golden Corner Jayanagar,No,No,3.3/5,14,Quick Bites,200
+Royal Grill,Yes,No,3.9/5,86,Cafe,700
+Golden Point Indiranagar,Yes,Yes,4.9/5,47,Casual Dining,"1,200"
+Little House Indiranagar,No,No,3.9/5,267,Quick Bites,500
+Upcoming Outlet 12,Yes,No,NEW,0,Quick Bites,800
+Little Grill HSR,Yes,No,3.8/5,12,Delivery,400
+Golden Hub Whitefield,Yes,No,4.1/5,657,"Pub, Bar","1,000"
+Street Grill Indiranagar,No,No,4.1/5,604,Delivery,500
+Street Corner JP Nagar,Yes,No,4.0/5,217,Quick Bites,400
+Hungry Bistro,Yes,No,3.4/5,12,Quick Bites,600
+Green Adda Indiranagar,Yes,No,3.7/5,265,Cafe,"1,000"
+Royal House Koramangala,Yes,No,3.8/5,135,Delivery,200
+Barbeque Nation,No,No,3.4/5,242,Quick Bites,500
+Little Adda,No,No,4.0/5,12,Quick Bites,300
+The Treats,No,Yes,4.9/5,691,Casual Dining,"1,500"
+Taste of Express Jayanagar,Yes,No,3.4/5,595,Quick Bites,500
+Bite Corner,Yes,No,3.5/5,91,Quick Bites,200
+Taste of Adda Indiranagar,Yes,No,4.1/5,310,Casual Dining,"1,000"
+Green Express Whitefield,No,No,3.9/5,991,Quick Bites,300
+Taste of Spot HSR,No,No,3.7/5,1726,Quick Bites,600
+Upcoming Outlet 33,Yes,No,-,0,Quick Bites,"1,000"
+Green Junction Indiranagar,No,No,3.8/5,1381,Delivery,300
+Golden Treats BTM,Yes,Yes,4.6/5,69,Casual Dining,"1,500"
+Royal Express,Yes,No,4.8/5,725,"Pub, Bar","1,800"
+Desi Bistro BTM,Yes,No,4.0/5,417,Quick Bites,250
+Daily Point,Yes,Yes,4.3/5,373,Casual Dining,"1,000"
+Bite Point Koramangala,No,No,3.6/5,187,Delivery,400
+Urban Dhaba Indiranagar,Yes,Yes,4.6/5,191,Casual Dining,"1,000"
+Upcoming Outlet 20,No,No,NEW,0,Bakery,"1,000"
+The Spot BTM,No,No,3.2/5,192,Delivery,400
+Desi Adda,No,No,4.0/5,829,"Pub, Bar","2,500"
+Spice Corner,Yes,Yes,4.9/5,414,Casual Dining,"2,500"
+Windmills Craftworks,No,Yes,4.6/5,3100,"Pub, Bar","2,200"
+Daily Express BTM,Yes,No,3.6/5,12,Quick Bites,400
+Urban Point,Yes,No,3.9/5,50,Quick Bites,200
+Taste of Diner Koramangala,No,No,3.9/5,12,Quick Bites,200
+The Express Koramangala,No,No,3.5/5,364,Quick Bites,300
+Truffles,Yes,No,3.9/5,123,Quick Bites,600
+Taste of Corner Jayanagar,Yes,No,3.7/5,206,Delivery,300
+Urban Adda HSR,Yes,No,4.5/5,418,Cafe,500
+Spice Hub,No,No,3.9/5,188,Quick Bites,300
+Desi Kitchen Whitefield,Yes,No,3.8/5,536,Quick Bites,300
+Flavors of Junction Whitefield,Yes,No,3.3/5,110,Quick Bites,600
+Upcoming Outlet 53,Yes,No,NEW,0,Casual Dining,500
+Royal Hub,Yes,No,4.0/5,164,Quick Bites,600
+Spice Diner BTM,No,Yes,3.8/5,175,Casual Dining,"1,200"
+Daily Diner Jayanagar,Yes,No,3.5/5,290,Quick Bites,250
+Desi Express Indiranagar,Yes,No,4.1/5,216,Bakery,300
+Little House Jayanagar,Yes,No,3.4/5,273,Quick Bites,300
+Royal Corner JP Nagar,Yes,No,4.1/5,120,Dessert Parlor,600
+Bite Point Whitefield,No,No,4.4/5,1630,Casual Dining,"1,800"
+Desi Adda Whitefield,Yes,Yes,4.1/5,14,Casual Dining,"1,500"
+Hungry Hub Indiranagar,Yes,No,3.5/5,37,Casual Dining,"1,200"
+Bite Kitchen Koramangala,No,No,4.1/5,27,Quick Bites,200
+Flavors of Hub Koramangala,Yes,No,4.0/5,275,Quick Bites,500
+Street Diner Indiranagar,Yes,No,3.8/5,41,Quick Bites,250
+Urban Grill Koramangala,Yes,No,4.1/5,1574,Casual Dining,"1,000"
+Daily Diner Indiranagar,Yes,Yes,3.9/5,96,Cafe,800
+Golden House BTM,Yes,No,3.9/5,77,Casual Dining,"2,200"
+Urban Corner JP Nagar,Yes,Yes,4.4/5,1046,Casual Dining,"1,500"
+Desi Adda HSR,No,No,3.4/5,139,Delivery,600
+Royal Diner Whitefield,Yes,No,3.4/5,171,Beverage Shop,350
+Desi Dhaba,Yes,No,3.9/5,201,Quick Bites,500
+Hungry Dhaba BTM,Yes,Yes,4.4/5,207,Casual Dining,"1,500"
+Green Adda BTM,No,Yes,4.9/5,65,Casual Dining,"1,800"
+Taste of Dhaba Koramangala,No,No,4.3/5,228,Quick Bites,400
+Golden Diner BTM,Yes,No,4.1/5,272,Cafe,400
+Upcoming Outlet 74,No,No,-,0,Dessert Parlor,800
+Upcoming Outlet 1,Yes,No,-,0,Casual Dining,"1,000"
+Upcoming Outlet 85,No,No,-,0,Cafe,"1,000"
+Daily Kitchen Koramangala,Yes,No,4.1/5,42,Cafe,500
+Urban Kitchen HSR,No,No,3.9/5,1082,Quick Bites,400
+Bite Corner BTM,Yes,No,4.0/5,1230,Delivery,400
+Upcoming Outlet 39,Yes,No,-,0,Beverage Shop,300
+Upcoming Outlet 51,Yes,No,NEW,0,Cafe,300
+Royal Treats Koramangala,Yes,Yes,3.9/5,305,Dessert Parlor,800
+Bite House Jayanagar,Yes,Yes,4.4/5,484,"Pub, Bar","1,800"
+Flavors of Dhaba HSR,Yes,No,4.3/5,199,Quick Bites,300
+Upcoming Outlet 90,No,No,-,0,Casual Dining,"1,000"
+Desi Corner,Yes,No,3.4/5,141,Quick Bites,300
+Corner House Ice Cream,No,No,4.6/5,2400,Dessert Parlor,300
+Desi Spot JP Nagar,Yes,No,4.3/5,21,Delivery,600
+Urban Hub Whitefield,No,No,3.9/5,1244,Delivery,250
+Street Kitchen,Yes,No,4.2/5,258,Casual Dining,800
+Green Express Indiranagar,Yes,No,3.6/5,1313,Quick Bites,200
+Street Diner,Yes,No,3.6/5,64,Delivery,600
+The Adda Jayanagar,Yes,No,3.8/5,100,Quick Bites,200
+Green Corner Whitefield,Yes,No,3.6/5,382,Bakery,400
+Bite Corner Indiranagar,Yes,No,4.1/5,784,Quick Bites,600
+Bite House JP Nagar,Yes,Yes,4.2/5,206,Casual Dining,"1,000"
+Urban Treats Jayanagar,Yes,No,3.4/5,136,Cafe,600
+Bite House,Yes,No,3.3/5,77,Quick Bites,250
+Upcoming Outlet 31,Yes,No,,0,Casual Dining,"1,000"
+Green Point HSR,Yes,No,3.7/5,321,Quick Bites,350
+Flavors of Treats,Yes,No,3.6/5,512,Quick Bites,300
+Bite Spot JP Nagar,Yes,No,3.8/5,697,Delivery,300
+The Dhaba,Yes,No,4.0/5,86,Quick Bites,300
+Meghana Foods,Yes,No,4.4/5,3900,Casual Dining,600
+Spice Junction Koramangala,Yes,No,4.4/5,79,Quick Bites,300
+Daily House JP Nagar,Yes,Yes,4.7/5,33,Casual Dining,"1,200"
+Hungry Dhaba,Yes,No,4.5/5,735,Casual Dining,"1,500"
+Golden Adda Indiranagar,Yes,No,3.8/5,118,Cafe,700
+Street Treats BTM,No,No,4.1/5,221,Dessert Parlor,800
+Royal Spot,Yes,No,3.6/5,236,Cafe,400
+Desi Hub,Yes,No,4.1/5,145,Cafe,400
+Upcoming Outlet 30,Yes,No,-,0,Casual Dining,"1,000"
+Desi House Koramangala,Yes,Yes,3.8/5,109,Casual Dining,"1,200"
+Bite Corner Koramangala,No,No,4.2/5,202,Quick Bites,350
+Taste of Junction,Yes,No,3.9/5,22,Quick Bites,350
+The Kitchen Koramangala,No,No,4.0/5,1262,Bakery,200
+Bite Kitchen Indiranagar,Yes,Yes,4.7/5,495,Casual Dining,"2,200"
+Little Hub,Yes,No,4.2/5,614,Dessert Parlor,700
+Hungry Adda Koramangala,Yes,No,3.6/5,31,Beverage Shop,400
+Bite Point,Yes,Yes,4.6/5,804,Casual Dining,"1,800"
+Golden Grill,Yes,Yes,4.9/5,12,Casual Dining,"1,800"
+Street Hub Indiranagar,No,No,3.4/5,255,Quick Bites,500
+Taste of Treats,Yes,No,3.9/5,190,Quick Bites,500
+Taste of Express BTM,Yes,Yes,4.1/5,402,Cafe,"1,000"
+Daily Spot JP Nagar,Yes,No,3.5/5,1194,Quick Bites,350
+Golden Corner,Yes,No,4.1/5,203,Delivery,400
+The Point,Yes,No,4.2/5,371,Cafe,800
+Daily Kitchen JP Nagar,Yes,No,4.1/5,611,Cafe,700
+Upcoming Outlet 73,No,No,-,0,"Pub, Bar",500
+Urban Hub JP Nagar,No,No,3.6/5,117,Quick Bites,600
+Daily Kitchen Koramangala,Yes,No,4.1/5,42,Cafe,500
+Taste of Bistro BTM,No,No,3.5/5,805,Quick Bites,200
+Daily Dhaba HSR,Yes,No,4.0/5,856,Casual Dining,"1,800"
+The Dhaba Indiranagar,Yes,No,3.8/5,26,Delivery,500
+Desi House Jayanagar,Yes,No,4.7/5,571,Casual Dining,"2,200"
+Royal Bistro,No,No,4.3/5,70,Casual Dining,"1,000"
+Bite Kitchen,No,No,4.4/5,58,Bakery,350
+Upcoming Outlet 37,No,No,-,0,Bakery,500
+The Point BTM,Yes,No,3.9/5,154,Quick Bites,350
+Desi Corner HSR,No,No,3.6/5,471,Beverage Shop,350
+Spice Adda Koramangala,No,No,4.0/5,124,Quick Bites,300
+Upcoming Outlet 62,No,No,NEW,0,Casual Dining,800
+Desi Grill HSR,Yes,No,4.0/5,211,Casual Dining,"1,800"
+Little Adda Koramangala,No,No,3.5/5,370,Dessert Parlor,500
+Daily Bistro Indiranagar,Yes,No,3.9/5,211,Quick Bites,350
+Hungry Diner Whitefield,No,Yes,4.4/5,789,Cafe,600
+Upcoming Outlet 100,No,No,-,0,Cafe,500
+Flavors of Express JP Nagar,Yes,Yes,4.9/5,262,"Pub, Bar","1,500"
+Little Grill Whitefield,Yes,No,4.1/5,173,Cafe,"1,000"
+Daily Junction JP Nagar,Yes,Yes,4.0/5,694,Casual Dining,"1,500"
+Little Bistro Whitefield,No,Yes,3.9/5,1070,Cafe,700
+Green Dhaba Whitefield,Yes,Yes,4.6/5,522,"Pub, Bar","1,200"
+Street Bistro JP Nagar,No,Yes,3.7/5,12,Casual Dining,"1,000"
+Hungry Kitchen,No,No,3.0/5,189,Beverage Shop,350
+Little Junction Whitefield,Yes,No,4.0/5,178,Dessert Parlor,800
+Street Treats Jayanagar,No,No,3.0/5,601,Delivery,200
+Upcoming Outlet 59,Yes,No,NEW,0,Cafe,800
+Desi Junction Jayanagar,Yes,Yes,4.5/5,13,Casual Dining,"1,800"
+Flavors of Express,No,Yes,4.5/5,844,Casual Dining,"1,000"
+Daily House,No,Yes,3.9/5,433,Casual Dining,"1,000"
+Royal House HSR,Yes,Yes,4.8/5,438,Casual Dining,"2,500"
+Green Corner Indiranagar,Yes,No,3.7/5,883,Quick Bites,350
+Desi Spot Whitefield,Yes,No,3.5/5,283,Dessert Parlor,600
+The Point Koramangala,Yes,No,3.4/5,220,Casual Dining,"1,200"
+Urban Hub JP Nagar,No,No,3.6/5,117,Quick Bites,600
+Upcoming Outlet 56,Yes,No,-,0,Bakery,500
+Green Corner Whitefield,Yes,No,3.6/5,382,Bakery,400
+Desi Adda BTM,Yes,Yes,4.5/5,600,Casual Dining,"1,200"
+Daily Hub,No,Yes,4.6/5,614,Casual Dining,"2,500"
+Green Kitchen BTM,Yes,No,4.1/5,298,Cafe,700
+Daily Corner Koramangala,Yes,No,4.2/5,265,Quick Bites,600
+Little Kitchen Whitefield,Yes,Yes,4.6/5,352,Casual Dining,"1,800"
+Flavors of Kitchen,Yes,Yes,4.5/5,344,Casual Dining,800
+Golden Kitchen,Yes,No,4.0/5,290,Cafe,400
+Taste of Hub HSR,Yes,No,3.6/5,68,Delivery,200
+Hungry Bistro Whitefield,Yes,Yes,4.6/5,342,Casual Dining,"1,000"
+The House Jayanagar,No,No,3.5/5,377,"Pub, Bar","1,200"
+Daily Diner,Yes,Yes,4.7/5,139,Casual Dining,"2,200"
+Upcoming Outlet 84,No,No,,0,Quick Bites,300
+Desi Treats Whitefield,Yes,Yes,4.7/5,1851,Casual Dining,"1,000"
+Royal Corner BTM,Yes,No,3.8/5,176,Beverage Shop,200
+Street Junction HSR,No,No,3.8/5,621,Cafe,600
+Flavors of Diner HSR,Yes,No,4.2/5,864,Dessert Parlor,700
+Street House,Yes,No,3.7/5,434,Cafe,600
+Daily Spot BTM,Yes,No,3.8/5,112,Quick Bites,200
+Spice Treats Indiranagar,Yes,No,3.9/5,224,Cafe,600
+Golden Bistro JP Nagar,No,No,3.4/5,1011,Bakery,200
+Bite Diner JP Nagar,No,No,3.5/5,592,Quick Bites,300
+Little Grill Jayanagar,Yes,No,3.8/5,113,Cafe,500
+Royal Hub Whitefield,Yes,No,3.7/5,527,Quick Bites,300
+Desi Hub Jayanagar,Yes,No,4.3/5,52,Cafe,800
+Spice Point Jayanagar,Yes,No,3.3/5,12,Cafe,800
+The Adda Jayanagar,Yes,No,3.8/5,100,Quick Bites,200
+Little Point Indiranagar,Yes,No,3.5/5,289,Bakery,400
+Daily Corner,No,No,3.6/5,19,Beverage Shop,250
+The Corner BTM,No,No,3.4/5,295,Quick Bites,300
+Spice Point JP Nagar,Yes,No,4.0/5,329,Quick Bites,600
+Upcoming Outlet 45,Yes,No,-,0,"Pub, Bar",500
+Little Junction BTM,Yes,No,4.1/5,474,Casual Dining,"2,500"
+Taste of Grill Koramangala,Yes,Yes,4.0/5,112,Casual Dining,800
+Street Adda Jayanagar,Yes,No,3.4/5,806,Cafe,800
+Hungry Kitchen HSR,No,No,3.8/5,146,Beverage Shop,500
+Green Hub Indiranagar,Yes,Yes,4.4/5,326,Casual Dining,"1,000"
+Royal Corner Koramangala,Yes,No,4.5/5,732,Delivery,350
+Bite Kitchen Whitefield,Yes,No,3.8/5,1454,Delivery,300
+Street Dhaba,Yes,No,4.0/5,21,Quick Bites,250
+Royal Corner Koramangala,Yes,No,4.5/5,732,Delivery,350
+Royal Spot,Yes,No,3.6/5,236,Cafe,400
+Urban Dhaba Whitefield,No,No,3.6/5,852,Bakery,250
+Hungry Grill Indiranagar,Yes,No,4.4/5,227,Quick Bites,400
+Desi Express Koramangala,Yes,No,4.1/5,469,Quick Bites,300
+Desi Kitchen HSR,Yes,No,4.0/5,435,Quick Bites,600
+Urban Kitchen JP Nagar,Yes,No,3.7/5,443,Delivery,200
+The House,Yes,No,3.5/5,74,Quick Bites,600
+McDonald's,Yes,No,3.9/5,2100,Quick Bites,400
+Royal Diner Koramangala,Yes,No,3.6/5,247,Quick Bites,200
+Royal Bistro Whitefield,No,No,4.1/5,749,Delivery,600
+Hungry Express Indiranagar,Yes,No,3.5/5,94,Quick Bites,250
+Little Grill,Yes,No,3.9/5,422,Delivery,200
+Green Treats HSR,Yes,No,3.6/5,792,Quick Bites,400
+Upcoming Outlet 95,Yes,No,NEW,0,"Pub, Bar","1,000"
+Urban Grill BTM,Yes,No,3.5/5,852,Quick Bites,600
+Upcoming Outlet 50,No,No,-,0,Dessert Parlor,800
+Daily Corner HSR,Yes,No,4.0/5,151,Quick Bites,250
+Green Diner JP Nagar,Yes,No,4.1/5,1108,Quick Bites,200
+Desi Grill Jayanagar,Yes,Yes,4.9/5,178,Casual Dining,"1,800"
+Spice Hub Indiranagar,Yes,No,3.5/5,271,Quick Bites,200
+Upcoming Outlet 89,Yes,No,-,0,"Pub, Bar",500
+Spice Corner Koramangala,No,No,4.4/5,217,Casual Dining,"2,500"
+KFC,Yes,No,3.8/5,1800,Quick Bites,450
+Green Dhaba,Yes,Yes,4.9/5,260,Casual Dining,"2,500"
+Urban House JP Nagar,Yes,No,3.4/5,111,Quick Bites,600
+Golden Bistro,No,No,3.5/5,145,Quick Bites,350
+Hungry Adda Whitefield,No,No,4.2/5,42,Bakery,250
+Golden Bistro Jayanagar,Yes,No,4.2/5,1129,Delivery,200
+Little Adda Jayanagar,Yes,No,3.3/5,709,Quick Bites,400
+Glen's Bakehouse,Yes,No,4.4/5,1700,Bakery,600
+Hungry Grill Jayanagar,Yes,Yes,4.4/5,313,Casual Dining,"1,500"
+Little Adda BTM,Yes,No,4.6/5,54,Quick Bites,300
+Green Bistro JP Nagar,Yes,No,4.3/5,349,Quick Bites,600
+Empire Restaurant,Yes,Yes,4.1/5,4100,Casual Dining,750
+Taste of Hub HSR,Yes,No,3.6/5,68,Delivery,200
+Bite Junction BTM,No,No,3.4/5,656,Quick Bites,250
+Upcoming Outlet 21,No,No,-,0,Delivery,500
+Taste of Corner Jayanagar,Yes,No,3.7/5,206,Delivery,300
+Royal Diner Jayanagar,Yes,Yes,4.3/5,424,Casual Dining,"1,800"
+Royal Point,Yes,No,3.8/5,354,Casual Dining,"1,000"
+Green House Whitefield,Yes,No,4.5/5,12,Casual Dining,"2,200"
+The Point,Yes,No,4.2/5,371,Cafe,800
+Upcoming Outlet 43,Yes,No,NEW,0,Casual Dining,"1,000"
+Hungry Kitchen BTM,Yes,No,4.3/5,609,Delivery,250
+Golden Bistro Indiranagar,No,Yes,4.2/5,338,Casual Dining,800
+Green Corner,Yes,No,3.2/5,336,Beverage Shop,300
+Taste of House Indiranagar,No,No,3.5/5,597,Bakery,250
+Urban Corner BTM,Yes,No,3.9/5,93,Cafe,700
+Upcoming Outlet 92,No,No,NEW,0,"Pub, Bar","1,000"
+Flavors of Kitchen HSR,Yes,No,3.8/5,192,Quick Bites,600
+Upcoming Outlet 96,No,No,,0,Delivery,"1,000"
+Royal Dhaba BTM,Yes,No,4.2/5,81,Cafe,600
+Taste of Grill Jayanagar,No,No,4.0/5,69,Quick Bites,350
+Daily Express HSR,No,No,3.5/5,202,Casual Dining,"2,200"
+Flavors of Spot JP Nagar,No,No,3.4/5,563,Delivery,600
+Desi Treats Whitefield,Yes,Yes,4.7/5,1851,Casual Dining,"1,000"
+Urban Bistro Jayanagar,Yes,No,4.5/5,109,Casual Dining,"2,500"
+Flavors of Diner BTM,Yes,No,4.3/5,698,Quick Bites,600
+Desi Diner HSR,Yes,No,3.6/5,918,Quick Bites,300
+Taste of Grill,Yes,No,4.2/5,76,Quick Bites,350
+Upcoming Outlet 35,Yes,No,NEW,0,"Pub, Bar",500
+Urban Spot JP Nagar,Yes,No,3.9/5,12,Quick Bites,250
+Taste of Corner JP Nagar,No,No,2.8/5,83,Delivery,200
+Hungry Point,No,No,3.7/5,186,Quick Bites,400
+Desi Adda Whitefield,Yes,Yes,4.1/5,14,Casual Dining,"1,500"
+Taste of Treats Jayanagar,Yes,No,3.6/5,121,Cafe,800
+Urban Treats,Yes,Yes,4.7/5,289,Casual Dining,"1,800"
+Green Bistro,Yes,No,4.0/5,177,Quick Bites,500
+Taste of Express Indiranagar,No,No,3.9/5,708,Dessert Parlor,400
+Golden Treats,No,Yes,3.6/5,245,Casual Dining,800
+Little Kitchen,No,No,3.7/5,892,Quick Bites,250
+Hungry Corner Koramangala,Yes,No,3.9/5,95,Quick Bites,250
+Bite Junction JP Nagar,Yes,No,3.5/5,430,Quick Bites,600
+Bite Express JP Nagar,Yes,No,3.9/5,437,Cafe,500
+Daily Kitchen Jayanagar,Yes,Yes,4.6/5,978,Casual Dining,"2,200"
+Royal Treats,Yes,No,4.1/5,337,Cafe,500
+Smoor,No,No,3.4/5,535,Quick Bites,250
+Royal Bistro Indiranagar,Yes,No,4.1/5,13,Quick Bites,400
+Urban Kitchen,No,No,4.0/5,440,Quick Bites,200
+Little House HSR,No,Yes,4.2/5,165,Casual Dining,"2,200"
+Daily Dhaba,Yes,No,4.4/5,1792,Casual Dining,800
+The Treats JP Nagar,Yes,No,4.4/5,226,Cafe,400
+The Bistro JP Nagar,Yes,No,4.3/5,289,Casual Dining,"2,500"
+Desi Grill,Yes,No,4.0/5,146,Quick Bites,250
+Golden Junction,Yes,No,2.9/5,232,Quick Bites,600
+Flavors of Diner Indiranagar,Yes,Yes,4.9/5,48,"Pub, Bar","1,800"
+Meghana Foods,No,No,4.2/5,158,Dessert Parlor,600
+Urban Spot,No,No,3.9/5,567,Quick Bites,500
+Upcoming Outlet 29,No,No,-,0,Delivery,800
+Street Adda HSR,Yes,No,3.9/5,26,Quick Bites,400
+Spice House Koramangala,No,No,3.7/5,477,Casual Dining,"2,500"
+Upcoming Outlet 99,Yes,No,NEW,0,Beverage Shop,300
+Flavors of Hub,Yes,No,4.3/5,607,Cafe,"1,000"
+Bite Adda,Yes,No,4.2/5,822,Quick Bites,600
+Hungry Corner,Yes,No,3.7/5,541,Cafe,600
+Upcoming Outlet 4,Yes,No,-,0,Casual Dining,300
+Bite Spot HSR,No,No,4.0/5,1221,Delivery,350
+Upcoming Outlet 18,Yes,No,-,0,"Pub, Bar",800
+Desi Junction Indiranagar,Yes,No,3.7/5,190,Delivery,400
+Upcoming Outlet 19,No,No,,0,Beverage Shop,800
+Flavors of Hub Whitefield,Yes,No,4.0/5,285,Casual Dining,"1,200"
+Green Point Koramangala,Yes,No,3.6/5,12,Cafe,700
+The Bistro Whitefield,Yes,No,3.8/5,60,Dessert Parlor,400
+Little House JP Nagar,No,No,3.8/5,1195,Cafe,500
+Spice House HSR,Yes,No,4.5/5,831,Casual Dining,"2,500"
+Spice Treats Whitefield,Yes,Yes,4.9/5,962,Casual Dining,"1,800"
+Taste of Junction Koramangala,Yes,No,4.1/5,770,Quick Bites,600
