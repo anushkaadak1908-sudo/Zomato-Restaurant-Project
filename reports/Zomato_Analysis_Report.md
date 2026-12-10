@@ -1,4 +1,4 @@
-# Zomato Restaurant Analysis Report
+# Food Delivery Zomato — Analysis Report
 
 ## 1. Project Overview
 This project analyzes **780 restaurants** from Zomato to understand what factors contribute to high ratings, dining costs, and customer popularity.

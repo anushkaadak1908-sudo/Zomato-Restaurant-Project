@@ -64,7 +64,7 @@ def generate_pdf_report(df: pd.DataFrame, summaries: dict) -> None:
 
     # ---- Cover Page ----
     story.append(Spacer(1, 2 * cm))
-    story.append(Paragraph("🍽 Zomato Restaurant Analysis", title_style))
+    story.append(Paragraph("🍽 Food Delivery Zomato", title_style))
     story.append(Paragraph("Automated Business Intelligence Report", subtitle_style))
     story.append(HRFlowable(width="100%", color=colors.HexColor("#E23744"), thickness=2))
     story.append(Spacer(1, 0.5 * cm))

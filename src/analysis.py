@@ -115,7 +115,7 @@ def _write_insights(summaries: dict, path: Path) -> None:
         lines.append(f"  {title}")
         lines.append("=" * 60)
 
-    lines.append("ZOMATO RESTAURANT ANALYSIS — BUSINESS INSIGHTS")
+    lines.append("FOOD DELIVERY ZOMATO — BUSINESS INSIGHTS")
     lines.append("=" * 60)
 
     # KPIs

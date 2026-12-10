@@ -1,6 +1,6 @@
-# 🍽 Zomato Restaurant Analysis
+# 🍽 Food Delivery Zomato
 
-A beginner-friendly data analysis project that explores restaurant data from Zomato to uncover business insights about ratings, dining costs, online ordering, table booking, and customer engagement.
+A beginner-friendly data analysis project (**Food Delivery Zomato**) that explores restaurant and food delivery data from Zomato to uncover business insights about ratings, dining costs, online ordering, table booking, and customer engagement.
 
 ---
 

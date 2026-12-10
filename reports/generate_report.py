@@ -184,7 +184,7 @@ def build_pdf_report(csv_path=DEFAULT_CSV,
     story = []
 
     # PAGE 1: TITLE & EXECUTIVE SUMMARY
-    story.append(Paragraph("ZOMATO RESTAURANT ANALYTICS REPORT", title_style))
+    story.append(Paragraph("FOOD DELIVERY ZOMATO — ANALYTICS REPORT", title_style))
     story.append(Paragraph("Comprehensive Restaurant Performance, Pricing Strategies & Dining Sentiment Analysis", subtitle_style))
     story.append(HRFlowable(width="100%", thickness=2, color=colors.HexColor("#CB202D"), spaceAfter=10))
 
@@ -402,7 +402,7 @@ def build_markdown_report(csv_path=DEFAULT_CSV,
     online_order_pct = (df["online_order"] == "Yes").mean() * 100
     table_booking_pct = (df["table_booking"] == "Yes").mean() * 100
 
-    md_content = f"""# Zomato Restaurant Analytics & Performance Report
+    md_content = f"""# Food Delivery Zomato — Analytics & Performance Report
 
 ## Executive Summary
 This report analyzes **{total_outlets} verified restaurant records** across primary dining categories. By auditing ratings, pricing, table reservations, and delivery services, we identify core operational drivers of restaurant success on the Zomato platform.

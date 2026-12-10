@@ -15,7 +15,7 @@ from src.config import CLEAN_FILE, PROCESSED_FILE
 
 def main():
     print("=" * 55)
-    print("  ZOMATO RESTAURANT ANALYSIS — Starting Pipeline")
+    print("  FOOD DELIVERY ZOMATO — Starting Pipeline")
     print("=" * 55)
 
     # -------------------------------------------------
